@@ -1,0 +1,1691 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF JPG 변환·HEIC 변환·이모지 정리·주휴수당 퇴직금 계산기 | 직장인 실용 웹툴 4종</title>
+<meta name="description" content="회원가입·설치 없이 브라우저에서 바로 쓰는 직장인 실용 웹툴 4종. 도면·문서 PDF를 페이지별 고화질 JPG로 변환(개별·ZIP 저장), 아이폰 HEIC 사진을 JPG로 1초 변환, PDF·카톡 복사문의 줄바꿈과 깨진 이모지 정리, 2026년 최저시급 10,320원 기준 주휴수당과 퇴직금 계산까지 한 페이지에서. 파일은 서버로 전송되지 않습니다.">
+<meta name="keywords" content="PDF JPG 변환, PDF 이미지 변환, 도면 PDF JPG, HEIC JPG 변환, 아이폰 사진 변환, heic 열기, 줄바꿈 정리, 이모지 깨짐, 텍스트 정리, 주휴수당 계산기, 2026 최저임금, 2026 최저시급, 퇴직금 계산기, 퇴직금 계산방법">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://9kz87ct8jc-spec.github.io/work-tools/">
+<meta name="theme-color" content="#3155d4">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="직장인 실용 웹툴 4종">
+<meta property="og:url" content="https://9kz87ct8jc-spec.github.io/work-tools/">
+<meta property="og:title" content="PDF JPG 변환·HEIC 변환·이모지 정리·주휴수당 퇴직금 계산기">
+<meta property="og:description" content="PDF→JPG, HEIC→JPG, 복사문 줄바꿈·이모지 정리, 2026년 주휴수당·퇴직금 계산까지. 설치 없이 브라우저에서, 파일은 내 기기 안에서만 처리됩니다.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="직장인 실용 웹툴 4종 — PDF·HEIC 변환, 텍스트 정리, 주휴수당·퇴직금">
+<meta name="twitter:description" content="PDF→JPG, HEIC→JPG, 이모지 깨짐 정리, 주휴수당·퇴직금 계산. 파일은 서버로 전송되지 않습니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233155d4'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle' fill='white' font-family='sans-serif'%3E%F0%9F%92%BC%3C/text%3E%3C/svg%3E">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f4f6fb; --card:#ffffff; --ink:#141821; --muted:#5c6675; --line:#e3e7f0;
+  --brand:#3155d4; --brand-dark:#2440a8; --brand-soft:#edf1ff; --accent:#0c9b74;
+  --accent-soft:#e8f7f1; --warn:#a15c07; --warn-soft:#fff6e5; --danger:#c0392b;
+  --radius:18px; --shadow:0 8px 24px rgba(17,28,60,.06); --shadow-lg:0 16px 40px rgba(17,28,60,.10);
+}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  word-break:keep-all;-webkit-text-size-adjust:100%;
+}
+h1,h2,h3{line-height:1.32;letter-spacing:-.015em}
+h1{font-size:clamp(1.45rem,4.2vw,2.15rem);margin:0 0 8px}
+h2{font-size:1.15rem;margin:0 0 6px}
+h3{font-size:1rem;margin:0 0 6px}
+p{margin:0 0 10px}
+a{color:var(--brand)}
+img,canvas{max-width:100%}
+button{font:inherit}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 14px;border-radius:10px;z-index:100}
+.skip:focus{left:16px}
+
+/* header */
+.site-head{background:linear-gradient(180deg,#ffffff 0%,#f7f9ff 100%);border-bottom:1px solid var(--line);padding:26px 0 20px}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:5px 10px;border-radius:999px;margin:0 0 12px;letter-spacing:.01em}
+.lead{color:var(--muted);margin:0;font-size:.95rem;max-width:780px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;list-style:none;padding:0}
+.badges li{font-size:.76rem;font-weight:600;color:#3c4657;background:#fff;border:1px solid var(--line);padding:4px 9px;border-radius:999px}
+.privacy{display:flex;gap:10px;align-items:flex-start;background:#eef8f4;border:1px solid #c6ecdf;color:#075c46;border-radius:14px;padding:11px 13px;font-size:.82rem;margin:16px 0 0;line-height:1.55}
+.privacy .pi{font-size:1.05rem;line-height:1.2}
+.privacy b{color:#05493a}
+
+/* tabs */
+.tabs{position:sticky;top:0;z-index:40;background:rgba(244,246,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tablist{display:flex;gap:6px;overflow-x:auto;padding:9px 16px;max-width:1120px;margin:0 auto;scrollbar-width:none}
+.tablist::-webkit-scrollbar{display:none}
+.tab{display:flex;align-items:center;gap:6px;white-space:nowrap;border:1px solid transparent;background:#fff;color:#3b4453;font-size:.9rem;font-weight:700;padding:10px 14px;border-radius:999px;cursor:pointer;transition:background .15s,color .15s,box-shadow .15s;min-height:42px}
+.tab:hover{background:#f6f8ff}
+.tab .ico{font-size:1rem}
+.tab[aria-selected="true"]{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(49,85,212,.28)}
+.tab:focus-visible{outline:3px solid #a9baff;outline-offset:2px}
+
+main{padding:20px 0 44px}
+.panel{display:none}
+.panel.active{display:block;animation:fade .18s ease}
+@keyframes fade{from{opacity:.4;transform:translateY(3px)}to{opacity:1;transform:none}}
+
+/* layout */
+.tool-head{margin:2px 0 14px}
+.tool-head h2{font-size:clamp(1.15rem,2.6vw,1.4rem);margin:0 0 4px}
+.tool-head p{margin:0;color:var(--muted);font-size:.88rem}
+.tool-head .hl{color:#075c46;font-weight:700}
+.panel{scroll-margin-top:120px}
+.grid-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.grid-side{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:16px;align-items:start}
+.stack{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);min-width:0}
+.card h2 .sub{font-size:.78rem;font-weight:600;color:var(--muted);margin-left:6px}
+.hint{color:var(--muted);font-size:.82rem;line-height:1.55;margin:0 0 10px}
+.hint.ok{color:#0a6b51;font-weight:600}
+.note{background:#f8faff;border:1px solid #dfe6ff;border-radius:12px;padding:10px 12px;font-size:.82rem;color:#3d4a68}
+.warnbox{background:var(--warn-soft);border:1px solid #f3dcae;border-radius:12px;padding:10px 12px;font-size:.82rem;color:#6b4508;margin-bottom:12px}
+.okbox{background:var(--accent-soft);border:1px solid #c6ecdf;border-radius:12px;padding:10px 12px;font-size:.82rem;color:#075c46}
+.warnbox[hidden],.okbox[hidden],.errbox[hidden],.progress[hidden]{display:none}
+.errbox{background:#fff1f0;border:1px solid #f4c9c5;border-radius:12px;padding:10px 12px;font-size:.82rem;color:#9c2c20;margin-top:10px}
+
+/* forms */
+label.field{display:block;margin:0 0 12px}
+label.field > span.lbl{display:block;font-size:.84rem;font-weight:700;margin-bottom:6px}
+input[type=text],input[type=number],input[type=date],input[type=url],select,textarea{
+  width:100%;border:1px solid #d7dce8;border-radius:12px;background:#fff;color:var(--ink);
+  padding:11px 12px;font:inherit;font-size:.95rem;transition:border-color .15s,box-shadow .15s;
+}
+input[type=text]:focus,input[type=number]:focus,input[type=date]:focus,select:focus,textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(49,85,212,.12)}
+textarea{resize:vertical;min-height:120px;line-height:1.65}
+input[type=range]{width:100%;accent-color:var(--brand)}
+input[type=checkbox],input[type=radio]{accent-color:var(--brand);width:16px;height:16px;margin:0}
+.inline{display:flex;align-items:center;gap:8px;font-size:.88rem;cursor:pointer}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row.end{justify-content:flex-end}
+.grow{flex:1 1 auto;min-width:0}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.fields .full{grid-column:1/-1}
+.amount-wrap{position:relative}
+.amount-wrap input{padding-right:34px;font-weight:700;font-size:1.05rem;letter-spacing:.01em;font-variant-numeric:tabular-nums;text-align:right}
+.amount-wrap .unit{position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.85rem;pointer-events:none}
+.seg{display:flex;background:#f1f3f9;border-radius:12px;padding:4px;gap:4px;border:1px solid var(--line);flex-wrap:wrap}
+.seg label{flex:1;text-align:center;font-size:.85rem;font-weight:700;color:#4b5565;border-radius:9px;padding:8px 6px;cursor:pointer;display:flex;justify-content:center;align-items:center;gap:6px;min-width:0}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:#fff;color:var(--brand);box-shadow:0 2px 8px rgba(20,35,80,.10)}
+.seg label:focus-within{outline:2px solid #a9baff}
+select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235c6675' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid transparent;border-radius:12px;padding:11px 16px;font-weight:700;font-size:.9rem;cursor:pointer;min-height:44px;transition:background .15s,box-shadow .15s,transform .05s;text-decoration:none}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(49,85,212,.22)}
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-ghost{background:#fff;border-color:#d7dce8;color:#333c4c}
+.btn-ghost:hover{background:#f6f8ff}
+.btn-soft{background:var(--brand-soft);color:var(--brand);border-color:#dbe3ff}
+.btn-soft:hover{background:#e3eaff}
+.btn-sm{padding:7px 11px;font-size:.8rem;border-radius:10px;min-height:34px}
+.btn-block{width:100%}
+.btn:disabled{opacity:.5;cursor:not-allowed;box-shadow:none}
+.btn-icon{width:30px;height:30px;min-height:30px;padding:0;border-radius:8px;background:#fff;border:1px solid #d7dce8;color:#5c6675;font-size:.85rem;cursor:pointer}
+.btn-icon:hover{background:#fff1f1;color:var(--danger);border-color:#f0c9c5}
+
+/* stats */
+.stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
+.stat{background:#f7f9ff;border:1px solid #e7ecfb;border-radius:12px;padding:9px 10px;min-width:0}
+.stat .k{display:block;font-size:.72rem;color:var(--muted);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stat .v{display:block;font-size:1.12rem;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stat.hot .v{color:var(--brand)}
+
+/* upload / files */
+.dropzone{border:2px dashed #c7d0e8;border-radius:16px;background:#fafbff;padding:26px 16px;text-align:center;cursor:pointer;transition:background .15s,border-color .15s;display:block;width:100%}
+.dropzone:hover,.dropzone.drag,.dropzone:focus-visible{background:#f1f5ff;border-color:var(--brand);outline:none}
+.dropzone .big{font-size:2rem;display:block;margin-bottom:6px}
+.dropzone strong{display:block;font-size:.96rem;margin-bottom:4px}
+.dropzone span.small{display:block;font-size:.79rem;color:var(--muted);line-height:1.5}
+.dropzone.disabled{opacity:.55;cursor:not-allowed;background:#f6f7fb}
+.progress{margin-top:12px}
+.progress-bar{height:8px;background:#edf0f8;border-radius:99px;overflow:hidden}
+.progress-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#5c7cf0,#3155d4);border-radius:99px;transition:width .2s}
+.progress .pt{display:block;font-size:.76rem;color:var(--muted);margin-top:5px}
+.file-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(142px,1fr));gap:10px;margin-top:12px}
+.file-card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.file-card .thumb{display:block;width:100%;height:150px;object-fit:contain;background-color:#eef1f7;background-image:repeating-conic-gradient(#e4e9f3 0% 25%, #f7f9fd 0% 50%);background-size:14px 14px}
+.file-card .pc-body{padding:8px 9px;display:flex;flex-direction:column;gap:3px;flex:1}
+.file-card .pc-name{font-size:.74rem;font-weight:800;color:#3b4453;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.file-card .pc-meta{font-size:.7rem;color:var(--muted);line-height:1.4}
+.file-card .pc-meta b{color:#0a6b51;font-variant-numeric:tabular-nums}
+.file-card .btn{margin-top:auto;width:100%}
+.summary{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;margin-top:12px}
+.summary[hidden]{display:none}
+.summary .tot{font-size:.82rem;color:#3c4453}
+.summary .tot b{font-size:1rem;font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums}
+.empty-state{border:1px dashed #d7dce8;border-radius:12px;padding:22px 14px;text-align:center;color:#8a93a6;font-size:.84rem;background:#fcfdff;margin-top:10px}
+
+/* text tool */
+.out-box{background:#fbfcff;border:1px solid #e4e9f7;border-radius:12px;padding:12px;min-height:170px;max-height:360px;overflow:auto;white-space:pre-wrap;word-break:break-word;font-size:.92rem;line-height:1.75;font-family:inherit}
+.out-box:empty::before{content:"정리된 결과가 여기에 표시됩니다.";color:#98a1b3}
+.out-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px}
+.copy-state{font-size:.78rem;color:var(--accent);font-weight:700;opacity:0;transition:opacity .2s}
+.copy-state.show{opacity:1}
+.opt-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;margin:10px 0 6px}
+.opt-grid .inline{font-size:.83rem;align-items:flex-start;line-height:1.45;padding:3px 0}
+.opt-grid .inline input{margin-top:2px;flex-shrink:0}
+
+/* calculator */
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.kpi{background:linear-gradient(135deg,#3155d4,#4a6ee8);color:#fff;border-radius:16px;padding:16px;margin-top:4px}
+.kpi .lbl{display:block;font-size:.8rem;opacity:.92;font-weight:600}
+.kpi .val{display:block;font-size:clamp(1.5rem,5.4vw,2.1rem);font-weight:800;letter-spacing:-.03em;line-height:1.2;font-variant-numeric:tabular-nums;margin:2px 0;overflow-wrap:anywhere}
+.kpi .sub{display:block;font-size:.76rem;opacity:.88}
+.kpi.green{background:linear-gradient(135deg,#0b8f6a,#12a87d)}
+.kpi.gray{background:linear-gradient(135deg,#5b6478,#6f7a90)}
+.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.mini{background:#f7f9ff;border:1px solid #e7ecfb;border-radius:12px;padding:9px 11px}
+.mini .k{display:block;font-size:.72rem;color:var(--muted);font-weight:700}
+.mini .v{display:block;font-size:1rem;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.mini .v small{font-size:.72rem;font-weight:600;color:var(--muted)}
+table.brk{width:100%;border-collapse:collapse;font-size:.86rem;font-variant-numeric:tabular-nums;margin-top:8px}
+table.brk th,table.brk td{padding:7px 4px;border-bottom:1px solid #eef1f8;text-align:right}
+table.brk th:first-child,table.brk td:first-child{text-align:left;color:#3b4453;font-weight:600}
+table.brk thead th{font-size:.73rem;color:var(--muted);font-weight:700;border-bottom:1px solid var(--line)}
+table.brk tr.total td{border-top:2px solid var(--line);border-bottom:0;font-weight:800;font-size:.94rem;padding-top:9px}
+.faq-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:6px 18px 14px;box-shadow:var(--shadow);margin-top:16px}
+.faq-card h2{padding-top:12px}
+details{border-top:1px solid var(--line);padding:0}
+details:first-of-type{border-top:0}
+summary{cursor:pointer;list-style:none;padding:13px 26px 13px 0;font-weight:700;font-size:.92rem;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:13px;font-size:1.15rem;color:#8a93a6;font-weight:400}
+details[open] summary::after{content:"−"}
+details .body{padding:0 0 14px;color:#48505f;font-size:.87rem;line-height:1.7}
+details .body p:last-child{margin-bottom:0}
+.howto{display:grid;gap:9px;margin:0;padding:0;list-style:none;counter-reset:step}
+.howto li{position:relative;padding-left:32px;font-size:.87rem;color:#3c4453}
+.howto li::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:var(--brand-soft);color:var(--brand);font-size:.72rem;font-weight:800;display:grid;place-items:center}
+.howto b{color:var(--ink)}
+.tips{margin:0;padding-left:18px;font-size:.85rem;color:#3c4453;line-height:1.7}
+.tips li + li{margin-top:4px}
+.tips b{color:var(--ink)}
+.src{font-size:.76rem;color:var(--muted);margin-top:8px}
+.src a{color:#4a5f9e}
+.mt0{margin-top:0}.mt8{margin-top:8px}.mt12{margin-top:12px}.mt16{margin-top:16px}.mb0{margin-bottom:0}
+.nw{white-space:nowrap}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:#141821;color:#fff;padding:11px 18px;border-radius:999px;font-size:.85rem;font-weight:700;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:100;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.foot{border-top:1px solid var(--line);background:#fff;padding:22px 0 32px;margin-top:10px}
+.foot p{font-size:.8rem;color:var(--muted);line-height:1.7}
+.foot strong{color:#3b4453}
+
+@media (max-width:900px){
+  .grid-2,.grid-side,.calc-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:560px){
+  body{font-size:15px}
+  .site-head{padding:20px 0 16px}
+  .card{padding:14px;border-radius:16px}
+  .grid-2,.grid-side,.calc-grid{gap:12px}
+  .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fields{grid-template-columns:1fr}
+  .opt-grid{grid-template-columns:1fr}
+  .faq-card{padding:4px 14px 10px}
+  .tablist{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:8px 12px;overflow:visible}
+  .tab{width:100%;justify-content:flex-start;font-size:.8rem;padding:9px 9px;gap:5px}
+  .file-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .file-card .thumb{height:140px}
+  .dropzone{padding:22px 12px}
+  .mini-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebApplication",
+      "name":"직장인 실용 웹툴 4종",
+      "applicationCategory":"UtilitiesApplication",
+      "operatingSystem":"Any",
+      "inLanguage":"ko",
+      "description":"PDF를 페이지별 고화질 JPG로 변환, 아이폰 HEIC 사진을 JPG로 변환, 복사한 텍스트의 줄바꿈과 깨지는 이모지를 정리, 2026년 최저임금 기준 주휴수당과 퇴직금을 계산하는 무료 웹 도구 모음.",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"PDF를 JPG로 바꿀 때 파일이 서버로 올라가나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. PDF 렌더링은 브라우저에 내려받은 pdf.js가 이 기기 안에서 처리하며, 파일이 서버로 전송되거나 저장되지 않습니다."}},
+        {"@type":"Question","name":"아이폰 HEIC 사진은 왜 갤럭시나 PC에서 안 열리나요?","acceptedAnswer":{"@type":"Answer","text":"HEIC는 애플이 쓰는 고효율 이미지 형식이라 윈도우나 안드로이드의 기본 사진 앱이 읽지 못하는 경우가 많습니다. JPG로 변환하면 어디서나 열립니다."}},
+        {"@type":"Question","name":"2026년 최저임금은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"2026년 1월 1일부터 12월 31일까지 적용되는 최저임금은 시간급 10,320원이며, 주 40시간·월 209시간 기준 월 환산액은 2,156,880원입니다. 2025년은 10,030원이었습니다."}},
+        {"@type":"Question","name":"주휴수당은 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"1주 소정근로시간이 40시간 이상이면 8시간분, 40시간 미만이면 (1주 소정근로시간÷40)×8시간분의 임금이 주휴수당입니다. 1주 소정근로시간이 15시간 미만이면 발생하지 않습니다."}},
+        {"@type":"Question","name":"퇴직금은 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"퇴직금 = 1일 평균임금 × 30일 × (재직일수÷365)입니다. 1일 평균임금은 퇴직 전 3개월 동안 지급된 임금 총액을 그 3개월의 역일수로 나눈 금액이며, 계속 근로기간이 1년 이상이고 4주 평균 1주 소정근로시간이 15시간 이상이어야 합니다."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <p class="eyebrow">무료 · 회원가입 없음 · 설치 없음</p>
+    <h1>직장인 실용 웹툴 <span class="nw">4종</span></h1>
+    <p class="lead">도면·문서 PDF를 JPG로, 아이폰 HEIC 사진을 JPG로, 복사한 글의 줄바꿈과 깨진 이모지를 정리하고, 2026년 기준 주휴수당·퇴직금까지. 브라우저에서 바로 쓰고 파일은 내 기기 안에서만 처리됩니다.</p>
+    <ul class="badges">
+      <li>PDF → JPG 고화질</li>
+      <li>HEIC → JPG</li>
+      <li>줄바꿈·이모지 정리</li>
+      <li>2026년 주휴수당·퇴직금</li>
+    </ul>
+    <p class="privacy"><span class="pi" aria-hidden="true">🔒</span><span><b>파일은 서버로 전송되지 않습니다.</b> PDF·사진 변환은 이 브라우저 안에서만 이뤄지고, 어떤 파일도 업로드·저장되지 않습니다. 변환한 이미지는 저장 버튼을 누를 때 내 기기로 내려받아집니다.</span></p>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="도구 선택">
+  <div class="tablist" role="tablist" aria-label="직장인 웹툴 4종">
+    <button class="tab" role="tab" id="tab-pdf" aria-controls="panel-pdf" aria-selected="true" tabindex="0"><span class="ico" aria-hidden="true">📄</span>PDF → JPG</button>
+    <button class="tab" role="tab" id="tab-heic" aria-controls="panel-heic" aria-selected="false" tabindex="-1"><span class="ico" aria-hidden="true">📱</span>HEIC → JPG</button>
+    <button class="tab" role="tab" id="tab-text" aria-controls="panel-text" aria-selected="false" tabindex="-1"><span class="ico" aria-hidden="true">🧹</span>텍스트 정리</button>
+    <button class="tab" role="tab" id="tab-payroll" aria-controls="panel-payroll" aria-selected="false" tabindex="-1"><span class="ico" aria-hidden="true">💰</span>주휴수당·퇴직금</button>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+<!-- ==================== TAB 1 · PDF → JPG ==================== -->
+<section class="panel active" id="panel-pdf" role="tabpanel" aria-labelledby="tab-pdf" tabindex="0">
+  <div class="tool-head">
+    <h2>도면·문서 PDF → JPG 고화질 변환기</h2>
+    <p>PDF의 페이지를 한 장씩 JPG로 만들어 미리보기로 확인하고, 한 장씩 또는 ZIP으로 한 번에 저장합니다. <span class="hl">카톡으로 받은 PDF를 문자·카톡으로 바로 보낼 때 필수!</span></p>
+  </div>
+
+  <div class="warnbox" id="pdfEngineWarn" hidden>
+    <b>PDF 변환 엔진을 불러오지 못했습니다.</b> 인터넷 연결을 확인한 뒤 <button class="btn btn-soft btn-sm" type="button" onclick="location.reload()">새로고침</button> 해 주세요. (엔진 파일은 pdf.js 공식 CDN에서 한 번만 받아옵니다. PDF 파일 자체는 어디에도 전송되지 않습니다.)
+  </div>
+
+  <div class="grid-side">
+    <div class="card">
+      <h2>PDF 올리기 <span class="sub">끌어다 놓으면 바로 변환</span></h2>
+      <label class="dropzone" id="pdfDrop" for="pdfInput" tabindex="0">
+        <span class="big" aria-hidden="true">📄</span>
+        <strong>PDF 파일을 끌어다 놓거나 눌러서 선택</strong>
+        <span class="small">여러 개 선택 가능 · 파일당 최대 100MB · 암호 없는 PDF</span>
+      </label>
+      <input type="file" id="pdfInput" accept="application/pdf,.pdf" multiple hidden>
+
+      <div class="fields mt12">
+        <label class="field"><span class="lbl">해상도</span>
+          <select id="pdfDpi">
+            <option value="150">150 DPI · 일반 문서</option>
+            <option value="200" selected>200 DPI · 선명하게</option>
+            <option value="300">300 DPI · 도면·작은 글씨</option>
+            <option value="450">450 DPI · 최대 화질</option>
+          </select>
+        </label>
+        <label class="field"><span class="lbl">JPG 품질 <output id="pdfQualityOut">92%</output></span>
+          <input type="range" id="pdfQuality" min="60" max="100" step="1" value="92" aria-label="JPG 품질">
+        </label>
+        <label class="field"><span class="lbl">페이지 범위 <span style="font-weight:600;color:var(--muted)">(비우면 전체)</span></span>
+          <input type="text" id="pdfRange" placeholder="예: 1-3,5" inputmode="text" autocomplete="off">
+        </label>
+        <label class="field"><span class="lbl">파일 이름 <span style="font-weight:600;color:var(--muted)">(비우면 원본)</span></span>
+          <input type="text" id="pdfName" placeholder="예: 3층 평면도" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="row">
+        <button class="btn btn-primary" type="button" id="pdfStart" disabled>선택한 옵션으로 다시 변환</button>
+        <button class="btn btn-ghost" type="button" id="pdfReset" disabled>비우기</button>
+      </div>
+
+      <div class="progress" id="pdfProgressWrap" hidden>
+        <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="pdfProgressBarWrap"><i id="pdfProgressBar"></i></div>
+        <span class="pt" id="pdfProgressText">변환 준비 중…</span>
+      </div>
+      <div class="errbox" id="pdfErr" hidden></div>
+      <p class="hint mt12 mb0">도면·작은 글씨는 <b>300 DPI</b>를 권장합니다. 페이지가 많을수록 시간과 메모리를 더 씁니다(20장 이하 권장).</p>
+    </div>
+
+    <div class="card">
+      <h2>변환 결과 <span class="sub" id="pdfResultCount">0장</span></h2>
+      <div class="empty-state" id="pdfEmpty">PDF를 올리면 페이지별 JPG 미리보기가 여기에 나옵니다.</div>
+      <div class="file-grid" id="pdfResults" aria-live="polite"></div>
+      <div class="summary" id="pdfSummary" hidden>
+        <span class="tot">전체 <b id="pdfTotalSize">0 KB</b> · <span id="pdfTotalPages">0</span>장</span>
+        <span class="row">
+          <button class="btn btn-soft btn-sm" type="button" id="pdfZip">🗂️ 전체 ZIP으로 저장</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="pdfCopyNote">페이지 목록 복사</button>
+        </span>
+      </div>
+      <p class="hint mt12 mb0">한 장씩 저장하려면 카드의 <b>JPG 저장</b>을 누르세요. ZIP은 압축 없이 묶기만 해서 페이지가 많아도 빠릅니다.</p>
+    </div>
+  </div>
+
+  <div class="grid-2 mt16">
+    <div class="faq-card">
+      <h2>사용 방법</h2>
+      <ol class="howto">
+        <li><b>PDF를 끌어다 놓거나 선택</b>하면 곧바로 페이지별 JPG로 변환됩니다.</li>
+        <li>미리보기에서 <b>글씨가 잘 보이는지</b> 확인합니다. 흐리면 해상도를 300 DPI로 올려 다시 변환합니다.</li>
+        <li>필요한 페이지만 <b>JPG 저장</b>, 전부 필요하면 <b>전체 ZIP으로 저장</b>을 누릅니다.</li>
+        <li>카톡·문자에 붙일 때는 <b>JPG</b>가 가장 안전합니다. 여러 장은 ZIP을 풀어 한 장씩 보내면 됩니다.</li>
+      </ol>
+    </div>
+    <div class="faq-card">
+      <h2>자주 묻는 질문</h2>
+      <details><summary>PDF가 열리지 않고 오류가 나요</summary><div class="body"><p>암호가 걸린 PDF이거나 파일이 손상된 경우입니다. 암호를 푼 뒤 다시 시도해 주세요. 스캔한 PDF는 글자가 아니라 그림이라 JPG로 바꿔도 그대로 이미지가 됩니다.</p></div></details>
+      <details><summary>해상도(DPI)는 무엇을 고르면 되나요</summary><div class="body"><p>화면·카톡용은 150~200 DPI로 충분하고, 도면이나 작은 글씨를 확대해 봐야 하면 300 DPI, 인쇄용이면 300~450 DPI를 쓰세요. DPI가 높을수록 파일 용량과 변환 시간이 늘어납니다.</p></div></details>
+      <details><summary>페이지 일부만 저장할 수 있나요</summary><div class="body"><p>가능합니다. 페이지 범위에 <b>1-3,5</b>처럼 입력하면 1·2·3·5쪽만 변환합니다. 범위를 비우면 전체 페이지를 변환합니다.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TAB 2 · HEIC → JPG ==================== -->
+<section class="panel" id="panel-heic" role="tabpanel" aria-labelledby="tab-heic" tabindex="0">
+  <div class="tool-head">
+    <h2>아이폰 HEIC → JPG 초고속 변환기</h2>
+    <p>아이폰으로 찍은 <b>.heic</b> 사진을 끌어다 놓으면 이 기기 안에서 바로 JPG로 바꿉니다. <span class="hl">아이폰 사진이 갤럭시·PC에서 안 열릴 때 1초 해결!</span></p>
+  </div>
+
+  <div class="warnbox" id="heicEngineWarn" hidden>
+    <b>HEIC 변환 엔진을 불러오지 못했습니다.</b> 인터넷 연결을 확인한 뒤 <button class="btn btn-soft btn-sm" type="button" onclick="location.reload()">새로고침</button> 해 주세요. 사진 자체는 서버로 전송되지 않습니다.
+  </div>
+
+  <div class="grid-side">
+    <div class="card">
+      <h2>사진 올리기 <span class="sub">여러 장 한 번에</span></h2>
+      <label class="dropzone" id="heicDrop" for="heicInput" tabindex="0">
+        <span class="big" aria-hidden="true">📱</span>
+        <strong>HEIC 사진을 끌어다 놓거나 눌러서 선택</strong>
+        <span class="small">.heic · .heif · JPG · PNG · WEBP · 파일당 최대 50MB</span>
+      </label>
+      <input type="file" id="heicInput" accept=".heic,.heif,image/heic,image/heif,image/*" multiple hidden>
+
+      <div class="fields mt12">
+        <label class="field"><span class="lbl">JPG 품질 <output id="heicQualityOut">92%</output></span>
+          <input type="range" id="heicQuality" min="60" max="100" step="1" value="92" aria-label="JPG 품질">
+        </label>
+        <label class="field"><span class="lbl">긴 변 최대 크기</span>
+          <select id="heicMax">
+            <option value="0" selected>원본 크기 그대로</option>
+            <option value="1920">1,920px (카톡·블로그)</option>
+            <option value="1280">1,280px (용량 아끼기)</option>
+            <option value="800">800px (미리보기)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="row">
+        <button class="btn btn-ghost" type="button" id="heicReset" disabled>비우기</button>
+      </div>
+
+      <div class="progress" id="heicProgressWrap" hidden>
+        <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="heicProgressBarWrap"><i id="heicProgressBar"></i></div>
+        <span class="pt" id="heicProgressText">변환 준비 중…</span>
+      </div>
+      <div class="errbox" id="heicErr" hidden></div>
+      <p class="hint mt12 mb0">아이폰 설정에서 <b>설정 → 카메라 → 포맷 → 높은 호환성</b>을 고르면 앞으로 찍는 사진이 JPG로 저장됩니다. 이미 찍은 HEIC 사진은 여기서 한 번에 바꾸세요.</p>
+    </div>
+
+    <div class="card">
+      <h2>변환 결과 <span class="sub" id="heicResultCount">0장</span></h2>
+      <div class="empty-state" id="heicEmpty">HEIC 사진을 올리면 JPG 변환 결과와 용량이 여기에 나옵니다.</div>
+      <div class="file-grid" id="heicResults" aria-live="polite"></div>
+      <div class="summary" id="heicSummary" hidden>
+        <span class="tot"><b id="heicTotalSize">0 KB</b> · <span id="heicTotalCount">0</span>장</span>
+        <span class="row">
+          <button class="btn btn-soft btn-sm" type="button" id="heicZip">🗂️ 전체 ZIP으로 저장</button>
+        </span>
+      </div>
+      <p class="hint mt12 mb0">JPG는 갤럭시·윈도우·맥·카톡·블로그 어디서나 열립니다. 변환 후 원본 HEIC는 그대로 남으니 지워도 됩니다.</p>
+    </div>
+  </div>
+
+  <div class="grid-2 mt16">
+    <div class="faq-card">
+      <h2>사용 방법</h2>
+      <ol class="howto">
+        <li>아이폰 사진은 <b>공유 → 파일에 저장</b>하거나 아이클라우드에서 내려받아 PC로 옮깁니다.</li>
+        <li>여기에 <b>끌어다 놓거나 선택</b>하면 자동으로 JPG로 변환됩니다.</li>
+        <li>필요하면 <b>품질·최대 크기</b>를 바꿔 용량을 줄입니다.</li>
+        <li><b>JPG 저장</b> 또는 <b>전체 ZIP</b>으로 받습니다.</li>
+      </ol>
+    </div>
+    <div class="faq-card">
+      <h2>자주 묻는 질문</h2>
+      <details><summary>HEIC가 뭔가요? 왜 안 열리나요</summary><div class="body"><p>HEIC(HEIF)는 애플이 쓰는 고효율 사진 형식입니다. 같은 화질에서 용량이 작지만, 윈도우나 안드로이드 기본 앱이 읽지 못해 깨지거나 빈 파일로 보이는 경우가 많습니다. JPG로 바꾸면 어디서나 열립니다.</p></div></details>
+      <details><summary>화질이 떨어지나요</summary><div class="body"><p>품질 92%면 눈으로 구분하기 어렵고 용량은 줄어듭니다. 원본 그대로 남기려면 품질 100%, 최대 크기 ‘원본’을 고르세요. 다만 JPG는 HEIC보다 용량이 큰 편입니다.</p></div></details>
+      <details><summary>라이브 포토·동영상도 되나요</summary><div class="body"><p>라이브 포토는 대표 사진 한 장만 JPG로 변환됩니다. 동영상(.mov)은 이 도구에서 변환하지 않습니다.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TAB 3 · 텍스트 정리 ==================== -->
+<section class="panel" id="panel-text" role="tabpanel" aria-labelledby="tab-text" tabindex="0">
+  <div class="tool-head">
+    <h2>이모지 깨짐 방지 &amp; 줄바꿈 정리기</h2>
+    <p>PDF·카톡에서 복사한 글의 어색한 행바꿈을 펴고, 구형 안드로이드·윈도우에서 네모(□)로 깨지는 이모지·특수문자를 표준 기호로 바꿉니다. 글자수를 보며 한 번에 복사하세요.</p>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h2>원본 붙여넣기 <span class="sub">입력 즉시 정리</span></h2>
+      <p class="hint">PDF에서 긁어 온 글, 카톡 대화, 메일 본문을 그대로 붙여넣으세요. 아래 옵션대로 자동으로 정리됩니다.</p>
+      <label class="sr-only" for="textInput">정리할 원본 텍스트</label>
+      <textarea id="textInput" rows="12" spellcheck="false" placeholder="여기에 붙여넣으세요.
+
+PDF에서 복사하면 문장 중간에
+이렇게 엔터가 끼어 들어갑니다.
+
+✅ 🔥 ✨ 같은 이모지도 함께 정리됩니다."></textarea>
+      <div class="stat-grid">
+        <div class="stat hot"><span class="k">글자(공백 포함)</span><span class="v" id="tChars">0</span></div>
+        <div class="stat"><span class="k">공백 제외</span><span class="v" id="tNoSpace">0</span></div>
+        <div class="stat"><span class="k">줄 수</span><span class="v" id="tLines">0</span></div>
+        <div class="stat"><span class="k">바이트(UTF-8)</span><span class="v" id="tBytes">0</span></div>
+      </div>
+      <div class="row">
+        <button class="btn btn-ghost btn-sm" type="button" id="textPaste">📥 붙여넣기</button>
+        <button class="btn btn-ghost btn-sm" type="button" id="textSample">예시 넣어 보기</button>
+        <button class="btn btn-ghost btn-sm" type="button" id="textClear">전체 지우기</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>정리 옵션</h2>
+      <label class="field"><span class="lbl">줄바꿈 처리</span>
+        <div class="seg" role="radiogroup" aria-label="줄바꿈 처리 방식">
+          <label><input type="radio" name="lbMode" value="paragraph" checked>문단 유지</label>
+          <label><input type="radio" name="lbMode" value="oneline">한 줄로 붙이기</label>
+          <label><input type="radio" name="lbMode" value="blank">빈 줄만 삭제</label>
+        </div>
+      </label>
+      <p class="hint" id="lbHint">문단 유지: 문단 안의 줄바꿈만 공백으로 펴고, 빈 줄로 나뉜 문단 사이는 그대로 둡니다. PDF 복사문에 가장 잘 맞습니다.</p>
+
+      <div class="opt-grid">
+        <label class="inline"><input type="checkbox" id="optList" checked> 목록(•·1.) 줄은 줄바꿈 유지</label>
+        <label class="inline"><input type="checkbox" id="optHyphen" checked> 줄 끝 하이픈으로 끊긴 영단어 붙이기</label>
+        <label class="inline"><input type="checkbox" id="optSpaces" checked> 중복 공백·탭 1칸으로</label>
+        <label class="inline"><input type="checkbox" id="optTrim" checked> 줄 앞뒤 공백 제거</label>
+        <label class="inline"><input type="checkbox" id="optBlank" checked> 빈 줄 여러 개 → 1줄</label>
+        <label class="inline"><input type="checkbox" id="optPunct" checked> 문장부호 앞 공백 제거</label>
+      </div>
+
+      <label class="field mt8"><span class="lbl">이모지·특수문자 처리</span>
+        <select id="emojiMode">
+          <option value="standard" selected>표준 범용 기호로 바꾸기 (권장)</option>
+          <option value="remove">모두 제거</option>
+          <option value="keep">그대로 두기 (전각·따옴표만 정리)</option>
+        </select>
+      </label>
+      <p class="hint mb0" id="emojiHint">✅ → [O], 🔥 → (불꽃), → 화살표는 →로. 구형 기기에서 네모로 깨지는 문자를 널리 표시되는 문자로 바꿉니다.</p>
+    </div>
+  </div>
+
+  <div class="card mt16">
+    <h2>정리된 결과 <span class="sub" id="textDiff">변경 없음</span></h2>
+    <div class="out-box" id="textOut" aria-live="polite" aria-label="정리된 텍스트"></div>
+    <div class="out-meta">
+      <span class="copy-state" id="textCopyState">복사했어요 ✓</span>
+      <span class="grow"></span>
+      <button class="btn btn-primary" type="button" id="textCopy">📋 결과 복사</button>
+    </div>
+  </div>
+
+  <div class="grid-2 mt16">
+    <div class="faq-card">
+      <h2>사용 방법</h2>
+      <ol class="howto">
+        <li>PDF·카톡에서 복사한 글을 <b>원본 칸에 붙여넣습니다</b>.</li>
+        <li>PDF 복사문이면 <b>문단 유지</b>, 표·목록이면 <b>목록 줄 유지</b>를 켜 둡니다.</li>
+        <li>구형 기기로 보낼 글은 이모지를 <b>표준 기호로 바꾸기</b>로 둡니다.</li>
+        <li><b>결과 복사</b>를 눌러 메일·카톡·문서에 붙여넣습니다.</li>
+      </ol>
+    </div>
+    <div class="faq-card">
+      <h2>자주 묻는 질문</h2>
+      <details><summary>이모지가 네모(□)로 보이는 이유</summary><div class="body"><p>그 기기의 글꼴에 해당 이모지가 없어서입니다. 최신 이모지는 구형 안드로이드·윈도우에서 네모나 물음표로 깨집니다. 표준 범용 기호로 바꾸면 어디서나 보입니다.</p></div></details>
+      <details><summary>문단이 다 붙어 버렸어요</summary><div class="body"><p>‘한 줄로 붙이기’를 고르면 모든 줄바꿈이 공백이 됩니다. 문단을 살리려면 <b>문단 유지</b>로 바꾸세요. 빈 줄이 문단 구분 역할을 합니다.</p></div></details>
+      <details><summary>원문이 바뀌나요</summary><div class="body"><p>아니요. 원본 칸의 글은 그대로 두고 결과 칸에만 정리본을 만듭니다. 마음에 안 들면 옵션을 바꾸면 즉시 다시 정리됩니다.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TAB 4 · 주휴수당·퇴직금 ==================== -->
+<section class="panel" id="panel-payroll" role="tabpanel" aria-labelledby="tab-payroll" tabindex="0">
+  <div class="tool-head">
+    <h2>2026 주휴수당 &amp; 퇴직금 간편 계산기</h2>
+    <p>2026년 최저시급 <b>10,320원</b>이 기본으로 들어 있습니다(직접 수정 가능). 주 15시간 기준 자동 판단과 세전 예상 퇴직금까지 바로 계산합니다.</p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h2>주휴수당 <span class="sub">주 15시간 이상</span></h2>
+      <div class="fields">
+        <label class="field full"><span class="lbl">시급 (원)</span>
+          <span class="amount-wrap"><input type="text" id="hwWage" value="10,320" inputmode="numeric" autocomplete="off" aria-label="시급"><span class="unit">원</span></span>
+        </label>
+        <label class="field full"><span class="lbl">1주 소정근로시간 <span style="font-weight:600;color:var(--muted)">(계약서 기준, 연장 제외)</span></span>
+          <span class="amount-wrap"><input type="text" id="hwHours" value="40" inputmode="numeric" autocomplete="off" aria-label="1주 소정근로시간"><span class="unit">시간</span></span>
+        </label>
+        <label class="field full"><span class="lbl">일한 날 <span style="font-weight:600;color:var(--muted)">(이번 주 소정근로일)</span></span>
+          <select id="hwDays">
+            <option value="5" selected>주 5일 (월~금)</option>
+            <option value="6">주 6일 (월~토)</option>
+            <option value="4">주 4일</option>
+            <option value="3">주 3일</option>
+            <option value="2">주 2일</option>
+          </select>
+        </label>
+      </div>
+      <div class="kpi" id="hwKpi">
+        <span class="lbl">이번 주 주휴수당</span>
+        <span class="val" id="hwWeek">0원</span>
+        <span class="sub" id="hwWeekSub">시급 × 8시간 (주 40시간 이상)</span>
+      </div>
+      <div class="mini-grid">
+        <div class="mini"><span class="k">한 달 환산 (×4.345주)</span><span class="v" id="hwMonth">0원</span></div>
+        <div class="mini"><span class="k">주급 총액 (근로+주휴)</span><span class="v" id="hwTotal">0원</span></div>
+        <div class="mini"><span class="k">주휴 포함 시급</span><span class="v" id="hwEffective">0원</span></div>
+        <div class="mini"><span class="k">월 환산 총급여</span><span class="v" id="hwMonthTotal">0원</span></div>
+      </div>
+      <div class="okbox mt12" id="hwOk" hidden></div>
+      <div class="warnbox mt12" id="hwWarn" hidden></div>
+      <table class="brk" aria-label="주휴수당 계산 내역">
+        <tbody>
+          <tr><td>1주 소정근로시간</td><td id="hwLineHours">40시간</td></tr>
+          <tr><td>주휴 시간 (소정 ÷ 40 × 8, 최대 8)</td><td id="hwLineLeave">8시간</td></tr>
+          <tr><td>주휴수당</td><td id="hwLinePay">0원</td></tr>
+          <tr class="total"><td>주급 합계</td><td id="hwLineTotal">0원</td></tr>
+        </tbody>
+      </table>
+      <p class="src">기준: 근로기준법 제55조, 근로기준법 시행령 제30조. 2026년 최저임금 시간급 10,320원(<a href="https://www.minimumwage.go.kr/customer/notice/view.do?bultnId=4657" target="_blank" rel="noopener">고용노동부 고시 제2025-47호</a>).</p>
+    </div>
+
+    <div class="card">
+      <h2>퇴직금 <span class="sub">계속근로 1년 이상</span></h2>
+      <div class="fields">
+        <label class="field"><span class="lbl">입사일</span>
+          <input type="date" id="payStart" aria-label="입사일">
+        </label>
+        <label class="field"><span class="lbl">퇴사일</span>
+          <input type="date" id="payEnd" aria-label="퇴사일">
+        </label>
+        <label class="field full"><span class="lbl">최근 3개월 임금 총액 (원) <span style="font-weight:600;color:var(--muted)">(세전)</span></span>
+          <span class="amount-wrap"><input type="text" id="payWages" value="9,000,000" inputmode="numeric" autocomplete="off" aria-label="최근 3개월 임금 총액"><span class="unit">원</span></span>
+        </label>
+        <label class="field full"><span class="lbl">1주 소정근로시간</span>
+          <select id="payHours">
+            <option value="40" selected>주 40시간 (5일·8시간)</option>
+            <option value="30">주 30시간</option>
+            <option value="25">주 25시간</option>
+            <option value="20">주 20시간</option>
+            <option value="15">주 15시간</option>
+            <option value="12">주 12시간 (15시간 미만)</option>
+          </select>
+        </label>
+      </div>
+      <div class="row" style="margin:-4px 0 10px;align-items:flex-end;gap:8px">
+        <label class="field" style="margin:0;flex:1 1 150px;min-width:0"><span class="lbl">월 환산 급여 (선택)</span>
+          <span class="amount-wrap"><input type="text" id="payMonthly" placeholder="예: 3,000,000" inputmode="numeric" autocomplete="off" aria-label="월 환산 급여"><span class="unit">원</span></span>
+        </label>
+        <button class="btn btn-ghost btn-sm" type="button" id="payFillMonthly" style="margin-bottom:2px">월급 × 3 자동 채우기</button>
+      </div>
+      <p class="hint mt0 mb8" style="margin-top:-2px">예시 값이 들어 있습니다. 본인 조건으로 바꿔 계산하세요. 급여가 매달 같으면 월급 × 3 버튼을 쓰면 됩니다.</p>
+      <div class="kpi green" id="payKpi">
+        <span class="lbl">예상 퇴직금 (세전)</span>
+        <span class="val" id="payAmount">0원</span>
+        <span class="sub" id="paySub">1일 평균임금 × 30일 × 재직일수÷365</span>
+      </div>
+      <div class="mini-grid">
+        <div class="mini"><span class="k">재직일수</span><span class="v" id="payDays">0<small>일</small></span></div>
+        <div class="mini"><span class="k">근속연수</span><span class="v" id="payYears">0<small>년</small></span></div>
+        <div class="mini"><span class="k">1일 평균임금</span><span class="v" id="payDaily">0원</span></div>
+        <div class="mini"><span class="k">3개월 일수</span><span class="v" id="payPeriodDays">0<small>일</small></span></div>
+      </div>
+      <div class="okbox mt12" id="payOk" hidden></div>
+      <div class="warnbox mt12" id="payWarn" hidden></div>
+      <table class="brk" aria-label="퇴직금 계산 내역">
+        <tbody>
+          <tr><td>최근 3개월 임금 총액</td><td id="payLineWages">0원</td></tr>
+          <tr><td>3개월 역일수</td><td id="payLinePeriod">0일</td></tr>
+          <tr><td>1일 평균임금</td><td id="payLineDaily">0원</td></tr>
+          <tr><td>30일분 평균임금</td><td id="payLine30">0원</td></tr>
+          <tr class="total"><td>퇴직금 (재직일수÷365)</td><td id="payLineTotal">0원</td></tr>
+        </tbody>
+      </table>
+      <p class="src">기준: 근로기준법 제34조, 근로자퇴직급여 보장법. 실제 금액은 상여금·연차수당 포함 여부, 퇴직연금 운용수익 등에 따라 달라지며, 이 계산은 세전 참고값입니다.</p>
+    </div>
+  </div>
+
+  <div class="grid-2 mt16">
+    <div class="faq-card">
+      <h2>계산 공식</h2>
+      <details open><summary>주휴수당 공식</summary><div class="body">
+        <p><b>1주 소정근로시간이 40시간 이상</b>이면 <b>시급 × 8시간</b>이 주휴수당입니다. 40시간 미만이면 <b>시급 × (소정근로시간 ÷ 40 × 8)</b>입니다.</p>
+        <p>예: 시급 10,320원, 주 20시간 근무 → 10,320 × (20÷40×8) = 10,320 × 4시간 = <b>41,280원</b>.</p>
+        <p>주 15시간 미만이면 주휴수당이 발생하지 않고, 소정근로일을 모두 출근(개근)해야 받을 수 있습니다. 연장·휴일근로 시간은 소정근로시간에 넣지 않습니다.</p>
+      </div></details>
+      <details><summary>퇴직금 공식</summary><div class="body">
+        <p><b>퇴직금 = 1일 평균임금 × 30일 × (재직일수 ÷ 365)</b></p>
+        <p><b>1일 평균임금 = 퇴직 전 3개월 임금 총액 ÷ 그 3개월의 역일수</b>(보통 89~92일). 3개월 임금에는 기본급·수당·상여금의 3/12·연차수당의 3/12가 들어갑니다.</p>
+        <p>예: 3개월 임금 9,000,000원, 3개월 91일, 재직 730일 → 1일 평균 98,901원 × 30 × (730÷365) = <b>5,934,060원</b>.</p>
+      </div></details>
+      <details><summary>2026년 최저임금</summary><div class="body">
+        <p>2026년 1월 1일~12월 31일 적용 시간급은 <b>10,320원</b>(2025년 10,030원에서 2.9% 인상), 주 40시간·월 209시간 기준 월 환산액 <b>2,156,880원</b>입니다. 업종 구분 없이 모든 사업장에 같습니다.</p>
+      </div></details>
+    </div>
+    <div class="faq-card">
+      <h2>알아두면 좋은 근로기준법 팁</h2>
+      <ul class="tips">
+        <li><b>퇴직금 조건</b>: 계속 근로 1년 이상 + 4주 평균 1주 소정근로시간 15시간 이상. 둘 중 하나가 안 되면 법정 퇴직금은 없습니다.</li>
+        <li><b>지급 기한</b>: 퇴직일부터 <b>14일 이내</b>가 원칙입니다. 늦어지면 지연이자(연 20%)를 청구할 수 있습니다.</li>
+        <li><b>퇴직연금 DC형</b>이면 회사가 매년 연봉의 1/12 이상을 적립하므로, 위 퇴직금과 액수가 다를 수 있습니다.</li>
+        <li><b>주휴수당</b>은 주 15시간 이상 + 소정근로일 개근이 조건이고, 알바·단기 근로자도 해당되면 받을 수 있습니다.</li>
+        <li><b>실업급여</b>: 권고사직·계약만료는 보통 해당, 자발적 퇴사는 원칙적으로 미해당(예외 사유 있음).</li>
+        <li><b>임금체불</b>: 고용노동부 1350 또는 노동청 진정. 임금채권 소멸시효는 3년입니다.</li>
+        <li>계산 결과는 <b>참고용</b>입니다. 정확한 금액은 회사 인사팀이나 공인노무사에게 확인하세요.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>직장인 실용 웹툴 4종</strong> — PDF→JPG, HEIC→JPG, 텍스트 정리, 주휴수당·퇴직금 계산기.</p>
+    <p>모든 변환은 브라우저 안에서만 처리되며 파일을 수집·저장하지 않습니다. PDF 렌더링은 pdf.js, HEIC 변환은 heic2any(각 공식 CDN)를 한 번 내려받아 쓰고, 이후에는 기기 안에서 동작합니다. 계산기는 참고용이며 법적 효력이 없습니다.</p>
+    <p>© 2026 work-tools · 무료 · 회원가입 없음</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer onerror="window.__pdfjsFailed=true"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/heic2any/0.0.4/heic2any.min.js" defer onerror="window.__heicFailed=true"></script>
+<script>
+(function(){
+'use strict';
+
+/* ================= 공통 유틸 ================= */
+var $ = function(s,r){ return (r||document).querySelector(s); };
+var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+var PDF_WORKER = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+var pdfReady = false, heicReady = false;
+var toastTimer = null;
+
+function toast(msg){
+  var t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2400);
+}
+function num(v){ var n = parseFloat(String(v == null ? '' : v).replace(/[^0-9.]/g,'')); return isFinite(n) ? n : 0; }
+function won(n){ return Math.round(n).toLocaleString('ko-KR') + '원'; }
+function fmtInt(n){ return Math.round(n).toLocaleString('ko-KR'); }
+function fmtBytes(b){
+  if (!b) return '0 KB';
+  if (b < 1024) return b + ' B';
+  if (b < 1024*1024) return (b/1024).toFixed(0) + ' KB';
+  return (b/1024/1024).toFixed(2) + ' MB';
+}
+function sanitizeName(s){
+  return String(s || 'file').replace(/[\\/:*?"<>|]+/g,'_').replace(/\.(pdf|heic|heif|jpe?g|png|webp)$/i,'').slice(0,60) || 'file';
+}
+function downloadBlob(blob, name){
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  a.href = url; a.download = name; a.rel = 'noopener';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+}
+function showErr(el, msg){
+  if (!msg){ el.hidden = true; el.textContent = ''; return; }
+  el.hidden = false; el.textContent = msg;
+}
+
+/* ================= 탭 ================= */
+function initTabs(){
+  var tabs = $$('.tab');
+  var panels = $$('.panel');
+  function select(tab, focus){
+    tabs.forEach(function(t){
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach(function(p){
+      p.classList.toggle('active', p.id === tab.getAttribute('aria-controls'));
+    });
+    if (focus) tab.focus();
+    try {
+      if (history.replaceState) history.replaceState(null, '', '#' + tab.getAttribute('aria-controls').replace('panel-',''));
+    } catch(e){ /* file:// 등에서 hash 변경이 막혀도 동작에는 영향 없음 */ }
+  }
+  tabs.forEach(function(tab, i){
+    tab.addEventListener('click', function(){ select(tab, false); });
+    tab.addEventListener('keydown', function(e){
+      var k = e.key, next = null;
+      if (k === 'ArrowRight' || k === 'ArrowDown') next = tabs[(i+1) % tabs.length];
+      else if (k === 'ArrowLeft' || k === 'ArrowUp') next = tabs[(i-1+tabs.length) % tabs.length];
+      else if (k === 'Home') next = tabs[0];
+      else if (k === 'End') next = tabs[tabs.length-1];
+      if (next){ e.preventDefault(); select(next, true); }
+    });
+  });
+  var hash = (location.hash || '').replace('#','');
+  var target = tabs.filter(function(t){ return t.getAttribute('aria-controls') === 'panel-' + hash; })[0];
+  if (target) select(target, false);
+}
+
+/* ================= ZIP (무압축, 라이브러리 없이) ================= */
+var CRC_TABLE = (function(){
+  var t = new Uint32Array(256);
+  for (var n = 0; n < 256; n++){
+    var c = n;
+    for (var k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+    t[n] = c >>> 0;
+  }
+  return t;
+})();
+function crc32(u8){
+  var c = 0xFFFFFFFF;
+  for (var i = 0; i < u8.length; i++) c = CRC_TABLE[(c ^ u8[i]) & 0xFF] ^ (c >>> 8);
+  return (c ^ 0xFFFFFFFF) >>> 0;
+}
+function buildZip(files){
+  var enc = new TextEncoder();
+  var parts = [], central = [], offset = 0;
+  var now = new Date();
+  var dosTime = ((now.getHours() << 11) | (now.getMinutes() << 5) | Math.floor(now.getSeconds()/2)) & 0xFFFF;
+  var dosDate = (((now.getFullYear() - 1980) << 9) | ((now.getMonth()+1) << 5) | now.getDate()) & 0xFFFF;
+  files.forEach(function(f){
+    var nameBytes = enc.encode(f.name);
+    var data = f.data;
+    var crc = crc32(data);
+    var lh = new DataView(new ArrayBuffer(30));
+    lh.setUint32(0, 0x04034b50, true);
+    lh.setUint16(4, 20, true);
+    lh.setUint16(6, 0x0800, true);
+    lh.setUint16(8, 0, true);
+    lh.setUint16(10, dosTime, true);
+    lh.setUint16(12, dosDate, true);
+    lh.setUint32(14, crc, true);
+    lh.setUint32(18, data.length, true);
+    lh.setUint32(22, data.length, true);
+    lh.setUint16(26, nameBytes.length, true);
+    lh.setUint16(28, 0, true);
+    parts.push(new Uint8Array(lh.buffer), nameBytes, data);
+    central.push({ nameBytes: nameBytes, crc: crc, size: data.length, offset: offset });
+    offset += 30 + nameBytes.length + data.length;
+  });
+  var cdStart = offset, cdSize = 0;
+  central.forEach(function(c){
+    var d = new DataView(new ArrayBuffer(46));
+    d.setUint32(0, 0x02014b50, true);
+    d.setUint16(4, 20, true);
+    d.setUint16(6, 20, true);
+    d.setUint16(8, 0x0800, true);
+    d.setUint16(10, 0, true);
+    d.setUint16(12, dosTime, true);
+    d.setUint16(14, dosDate, true);
+    d.setUint32(16, c.crc, true);
+    d.setUint32(20, c.size, true);
+    d.setUint32(24, c.size, true);
+    d.setUint16(28, c.nameBytes.length, true);
+    d.setUint16(30, 0, true);
+    d.setUint16(32, 0, true);
+    d.setUint16(34, 0, true);
+    d.setUint16(36, 0, true);
+    d.setUint32(38, 0, true);
+    d.setUint32(42, c.offset, true);
+    parts.push(new Uint8Array(d.buffer), c.nameBytes);
+    cdSize += 46 + c.nameBytes.length;
+  });
+  var end = new DataView(new ArrayBuffer(22));
+  end.setUint32(0, 0x06054b50, true);
+  end.setUint16(8, central.length, true);
+  end.setUint16(10, central.length, true);
+  end.setUint32(12, cdSize, true);
+  end.setUint32(16, cdStart, true);
+  parts.push(new Uint8Array(end.buffer));
+  return new Blob(parts, { type: 'application/zip' });
+}
+
+/* ================= 엔진 상태 ================= */
+function bootEngines(){
+  if (window.pdfjsLib && !window.__pdfjsFailed){
+    try {
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc = PDF_WORKER;
+      pdfReady = true;
+    } catch(e){ pdfReady = false; }
+  }
+  if (typeof window.heic2any === 'function') heicReady = true;
+  if (!pdfReady){
+    $('#pdfEngineWarn').hidden = false;
+    $('#pdfDrop').classList.add('disabled');
+    $('#pdfInput').disabled = true;
+  }
+  if (!heicReady){
+    $('#heicEngineWarn').hidden = false;
+    $('#heicDrop').classList.add('disabled');
+    $('#heicInput').disabled = true;
+  }
+}
+
+/* ================= 1. PDF → JPG ================= */
+function initPdf(){
+  var st = { docs: [], pages: [], busy: false, stale: false };
+  var drop = $('#pdfDrop'), input = $('#pdfInput');
+  var results = $('#pdfResults'), empty = $('#pdfEmpty');
+  var startBtn = $('#pdfStart'), resetBtn = $('#pdfReset');
+  var zipBtn = $('#pdfZip'), summary = $('#pdfSummary'), errBox = $('#pdfErr');
+  var progWrap = $('#pdfProgressWrap'), bar = $('#pdfProgressBar'), barWrap = $('#pdfProgressBarWrap'), progText = $('#pdfProgressText');
+
+  function sync(){
+    startBtn.disabled = !(st.pages.length || st.docs.length) || st.busy || !pdfReady;
+    resetBtn.disabled = st.busy || (!st.docs.length && !st.pages.length);
+    zipBtn.disabled = st.busy || !st.pages.length;
+    empty.hidden = st.pages.length > 0;
+    summary.hidden = !st.pages.length;
+    $('#pdfResultCount').textContent = st.pages.length + '장';
+    var total = st.pages.reduce(function(a,p){ return a + p.blob.size; }, 0);
+    $('#pdfTotalSize').textContent = fmtBytes(total);
+    $('#pdfTotalPages').textContent = st.pages.length;
+  }
+
+  function clearPages(){
+    st.pages.forEach(function(p){ if (p.url) URL.revokeObjectURL(p.url); });
+    st.pages = [];
+    results.innerHTML = '';
+    showErr(errBox, '');
+    sync();
+  }
+
+  function resetAll(){
+    clearPages();
+    st.docs = [];
+    input.value = '';
+    progWrap.hidden = true;
+    bar.style.width = '0%';
+    st.stale = false;
+    sync();
+  }
+
+  function parseRange(str, max){
+    var s = String(str || '').trim();
+    if (!s) { var all = []; for (var i = 1; i <= max; i++) all.push(i); return all; }
+    var out = {};
+    s.split(/[,\s]+/).filter(Boolean).forEach(function(part){
+      var m = part.match(/^(\d+)\s*[-~]\s*(\d+)$/);
+      if (m){
+        var a = parseInt(m[1],10), b = parseInt(m[2],10);
+        if (a > b){ var t = a; a = b; b = t; }
+        for (var i = a; i <= b; i++) if (i >= 1 && i <= max) out[i] = 1;
+      } else if (/^\d+$/.test(part)){
+        var n = parseInt(part,10);
+        if (n >= 1 && n <= max) out[n] = 1;
+      }
+    });
+    return Object.keys(out).map(Number).sort(function(a,b){ return a - b; });
+  }
+
+  async function renderPage(doc, pageNo, dpi, quality, nameBase, fileName){
+    var page = await doc.getPage(pageNo);
+    var scale = dpi / 72;
+    var vp = page.getViewport({ scale: scale });
+    var biggest = Math.max(vp.width, vp.height);
+    var MAXPX = 6000;
+    if (biggest > MAXPX) vp = page.getViewport({ scale: scale * (MAXPX / biggest) });
+    var canvas = document.createElement('canvas');
+    canvas.width = Math.max(1, Math.ceil(vp.width));
+    canvas.height = Math.max(1, Math.ceil(vp.height));
+    var ctx = canvas.getContext('2d', { alpha: false });
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    await page.render({ canvasContext: ctx, viewport: vp, background: '#ffffff' }).promise;
+    var blob = await new Promise(function(res){ canvas.toBlob(res, 'image/jpeg', quality); });
+    if (!blob) throw new Error('이미지 변환 실패');
+    var label = String(pageNo).padStart(String(doc.numPages).length, '0');
+    return {
+      blob: blob,
+      name: nameBase + '_p' + label + '.jpg',
+      file: fileName,
+      pageNo: pageNo,
+      width: canvas.width,
+      height: canvas.height,
+      url: URL.createObjectURL(blob)
+    };
+  }
+
+  function addCard(p){
+    var card = document.createElement('div');
+    card.className = 'file-card';
+    var img = document.createElement('img');
+    img.className = 'thumb';
+    img.src = p.url;
+    img.alt = p.file + ' ' + p.pageNo + '쪽 미리보기';
+    img.loading = 'lazy';
+    var body = document.createElement('div');
+    body.className = 'pc-body';
+    var nm = document.createElement('span');
+    nm.className = 'pc-name';
+    nm.textContent = p.name;
+    nm.title = p.name;
+    var meta = document.createElement('span');
+    meta.className = 'pc-meta';
+    meta.innerHTML = p.width + '×' + p.height + 'px · <b>' + fmtBytes(p.blob.size) + '</b>';
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'btn btn-soft btn-sm';
+    btn.textContent = 'JPG 저장';
+    btn.addEventListener('click', function(){ downloadBlob(p.blob, p.name); toast('JPG를 저장했어요'); });
+    body.appendChild(nm); body.appendChild(meta); body.appendChild(btn);
+    card.appendChild(img); card.appendChild(body);
+    results.appendChild(card);
+  }
+
+  async function convert(){
+    if (!pdfReady){ showErr(errBox, 'PDF 엔진을 불러오지 못했습니다. 인터넷 연결을 확인하고 새로고침해 주세요.'); return; }
+    if (!st.docs.length){ showErr(errBox, 'PDF 파일을 먼저 올려 주세요.'); return; }
+    st.busy = true; sync();
+    showErr(errBox, '');
+    clearPages();
+    progWrap.hidden = false;
+    bar.style.width = '0%';
+    barWrap.setAttribute('aria-valuenow', '0');
+    progText.textContent = '페이지를 읽는 중…';
+
+    var dpi = parseInt($('#pdfDpi').value, 10) || 200;
+    var quality = (parseInt($('#pdfQuality').value, 10) || 92) / 100;
+    var nameOpt = $('#pdfName').value.trim();
+    var rangeStr = $('#pdfRange').value;
+    var jobs = [];
+    var errors = [];
+
+    st.docs.forEach(function(item){
+      var pages = parseRange(rangeStr, item.pdf.numPages);
+      if (!pages.length) errors.push(item.file.name + ': 페이지 범위에 맞는 페이지가 없습니다.');
+      pages.forEach(function(pNo){ jobs.push({ item: item, pageNo: pNo }); });
+    });
+    if (!jobs.length){
+      st.busy = false; sync(); progWrap.hidden = true;
+      showErr(errBox, errors.join(' ') || '변환할 페이지가 없습니다. 페이지 범위를 확인해 주세요.');
+      return;
+    }
+    var multi = st.docs.length > 1;
+    if (jobs.length > 100){
+      st.busy = false; sync(); progWrap.hidden = true;
+      showErr(errBox, '한 번에 최대 100장까지 변환할 수 있습니다(요청 ' + jobs.length + '장). 페이지 범위를 나눠서 변환해 주세요.');
+      return;
+    }
+    var done = 0;
+    for (var i = 0; i < jobs.length; i++){
+      var job = jobs[i];
+      try {
+        var base = nameOpt ? sanitizeName(nameOpt + (multi ? '_' + (st.docs.indexOf(job.item)+1) : '')) : sanitizeName(job.item.file.name);
+        var p = await renderPage(job.item.pdf, job.pageNo, dpi, quality, base, job.item.file.name);
+        st.pages.push(p);
+        addCard(p);
+      } catch (e){
+        errors.push(job.item.file.name + ' ' + job.pageNo + '쪽: ' + (e && e.message ? e.message : '변환 실패'));
+      }
+      done++;
+      var pct = Math.round(done / jobs.length * 100);
+      bar.style.width = pct + '%';
+      barWrap.setAttribute('aria-valuenow', String(pct));
+      progText.textContent = done + ' / ' + jobs.length + '장 변환 (' + pct + '%)';
+      sync();
+      await new Promise(function(r){ setTimeout(r, 0); });
+    }
+    progText.textContent = '변환 완료 · ' + st.pages.length + '장';
+    setTimeout(function(){ progWrap.hidden = true; }, 1200);
+    if (errors.length) showErr(errBox, errors.slice(0, 3).join(' / '));
+    st.busy = false; st.stale = false;
+    sync();
+    if (st.pages.length) toast(st.pages.length + '장을 JPG로 변환했어요');
+  }
+
+  async function addFiles(fileList){
+    var files = Array.prototype.slice.call(fileList || []).filter(function(f){
+      return /\.pdf$/i.test(f.name) || f.type === 'application/pdf';
+    });
+    if (!files.length){ showErr(errBox, 'PDF 파일만 올릴 수 있습니다.'); return; }
+    var tooBig = files.filter(function(f){ return f.size > 100*1024*1024; });
+    files = files.filter(function(f){ return f.size <= 100*1024*1024; });
+    if (tooBig.length) showErr(errBox, tooBig.length + '개 파일이 100MB를 넘어 제외했습니다.');
+    if (!files.length) return;
+    if (!pdfReady){ showErr(errBox, 'PDF 엔진을 불러오지 못했습니다. 인터넷 연결을 확인하고 새로고침해 주세요.'); return; }
+    st.busy = true; sync();
+    progWrap.hidden = false;
+    progText.textContent = 'PDF를 여는 중…';
+    for (var i = 0; i < files.length; i++){
+      var f = files[i];
+      try {
+        var buf = await f.arrayBuffer();
+        var doc = await window.pdfjsLib.getDocument({ data: new Uint8Array(buf), isEvalSupported: false, verbosity: 0 }).promise;
+        st.docs.push({ file: f, pdf: doc });
+      } catch (e){
+        var msg = (e && (e.name === 'PasswordException' || /password/i.test(e.message || ''))) ? '암호가 걸린 PDF입니다. 암호를 푼 뒤 다시 시도해 주세요.' : 'PDF를 읽지 못했습니다: ' + f.name;
+        showErr(errBox, msg);
+      }
+    }
+    st.busy = false; sync();
+    if (!st.docs.length){ progWrap.hidden = true; return; }
+    await convert();
+  }
+
+  function bindDrop(el, handler){
+    el.addEventListener('dragover', function(e){ e.preventDefault(); el.classList.add('drag'); });
+    el.addEventListener('dragleave', function(){ el.classList.remove('drag'); });
+    el.addEventListener('drop', function(e){
+      e.preventDefault(); el.classList.remove('drag');
+      if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files.length) handler(e.dataTransfer.files);
+    });
+    el.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); input.click(); }
+    });
+  }
+  bindDrop(drop, addFiles);
+  input.addEventListener('change', function(){ addFiles(input.files); input.value = ''; });
+
+  $('#pdfDpi').addEventListener('change', function(){ if (st.docs.length) st.stale = true; startBtn.disabled = !pdfReady || !st.docs.length || st.busy; if (st.stale && st.docs.length) startBtn.textContent = '옵션 바꿔 다시 변환'; });
+  $('#pdfQuality').addEventListener('input', function(){
+    $('#pdfQualityOut').textContent = this.value + '%';
+    if (st.docs.length){ st.stale = true; startBtn.textContent = '옵션 바꿔 다시 변환'; }
+  });
+  startBtn.addEventListener('click', function(){ if (!st.busy) convert(); });
+  resetBtn.addEventListener('click', resetAll);
+
+  zipBtn.addEventListener('click', async function(){
+    if (!st.pages.length) return;
+    zipBtn.disabled = true;
+    var base = st.pages.length === 1 ? 'pdf_jpg_' : 'pdf_jpg_';
+    try {
+      var files = [];
+      for (var i = 0; i < st.pages.length; i++){
+        var buf = await st.pages[i].blob.arrayBuffer();
+        files.push({ name: st.pages[i].name, data: new Uint8Array(buf) });
+      }
+      downloadBlob(buildZip(files), base + new Date().toISOString().slice(0,10) + '.zip');
+      toast('ZIP 파일로 저장했어요');
+    } catch (e){
+      toast('ZIP 저장에 실패했어요');
+    } finally { zipBtn.disabled = false; }
+  });
+
+  $('#pdfCopyNote').addEventListener('click', function(){
+    if (!st.pages.length){ toast('변환한 페이지가 없어요'); return; }
+    var lines = st.pages.map(function(p){ return p.name + ' (' + p.width + '×' + p.height + ', ' + fmtBytes(p.blob.size) + ')'; });
+    copyText(lines.join('\n'), '페이지 목록을 복사했어요');
+  });
+
+  sync();
+  window.__pdfTest = { st: st, convert: convert };
+}
+
+/* ================= 2. HEIC → JPG ================= */
+function loadImageEl(blob){
+  return new Promise(function(res, rej){
+    var url = URL.createObjectURL(blob);
+    var img = new Image();
+    img.onload = function(){ res({ img: img, url: url }); };
+    img.onerror = function(){ URL.revokeObjectURL(url); rej(new Error('이미지를 읽지 못했습니다')); };
+    img.src = url;
+  });
+}
+
+function initHeic(){
+  var st = { items: [], busy: false };
+  var drop = $('#heicDrop'), input = $('#heicInput');
+  var results = $('#heicResults'), empty = $('#heicEmpty');
+  var resetBtn = $('#heicReset'), zipBtn = $('#heicZip'), summary = $('#heicSummary'), errBox = $('#heicErr');
+  var progWrap = $('#heicProgressWrap'), bar = $('#heicProgressBar'), barWrap = $('#heicProgressBarWrap'), progText = $('#heicProgressText');
+
+  function sync(){
+    resetBtn.disabled = st.busy || !st.items.length;
+    zipBtn.disabled = st.busy || !st.items.length;
+    empty.hidden = st.items.length > 0;
+    summary.hidden = !st.items.length;
+    $('#heicResultCount').textContent = st.items.length + '장';
+    $('#heicTotalCount').textContent = st.items.length;
+    var total = st.items.reduce(function(a,it){ return a + it.blob.size; }, 0);
+    $('#heicTotalSize').textContent = fmtBytes(total);
+  }
+
+  function resetAll(){
+    st.items.forEach(function(it){ if (it.url) URL.revokeObjectURL(it.url); });
+    st.items = [];
+    results.innerHTML = '';
+    showErr(errBox, '');
+    progWrap.hidden = true;
+    bar.style.width = '0%';
+    input.value = '';
+    sync();
+  }
+
+  function addCard(it){
+    var card = document.createElement('div');
+    card.className = 'file-card';
+    var img = document.createElement('img');
+    img.className = 'thumb'; img.src = it.url; img.alt = it.name + ' 미리보기'; img.loading = 'lazy';
+    var body = document.createElement('div');
+    body.className = 'pc-body';
+    var nm = document.createElement('span');
+    nm.className = 'pc-name'; nm.textContent = it.name; nm.title = it.name;
+    var meta = document.createElement('span');
+    meta.className = 'pc-meta';
+    meta.innerHTML = it.width + '×' + it.height + 'px<br>' + fmtBytes(it.origSize) + ' → <b>' + fmtBytes(it.blob.size) + '</b>';
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'btn btn-soft btn-sm'; btn.textContent = 'JPG 저장';
+    btn.addEventListener('click', function(){ downloadBlob(it.blob, it.name); toast('JPG를 저장했어요'); });
+    body.appendChild(nm); body.appendChild(meta); body.appendChild(btn);
+    card.appendChild(img); card.appendChild(body);
+    results.appendChild(card);
+  }
+
+  async function convertOne(file, quality, maxSide){
+    var isHeic = /\.(heic|heif)$/i.test(file.name) || /image\/(heic|heif)/i.test(file.type);
+    var blob = file;
+    if (isHeic){
+      if (!heicReady) throw new Error('HEIC 엔진을 불러오지 못했습니다');
+      var out = await window.heic2any({ blob: file, toType: 'image/jpeg', quality: quality, multiple: false });
+      blob = Array.isArray(out) ? out[0] : out;
+      if (!blob) throw new Error('변환 결과가 비어 있습니다');
+    } else if (!/^image\//.test(file.type) && !/\.(jpe?g|png|webp)$/i.test(file.name)){
+      throw new Error('이미지 파일이 아닙니다');
+    }
+    var loaded = await loadImageEl(blob);
+    var img = loaded.img;
+    var w = img.naturalWidth || img.width;
+    var h = img.naturalHeight || img.height;
+    var ratio = 1;
+    if (maxSide && Math.max(w, h) > maxSide) ratio = maxSide / Math.max(w, h);
+    var canvas = document.createElement('canvas');
+    canvas.width = Math.max(1, Math.round(w * ratio));
+    canvas.height = Math.max(1, Math.round(h * ratio));
+    var ctx = canvas.getContext('2d', { alpha: false });
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    URL.revokeObjectURL(loaded.url);
+    var jpg = await new Promise(function(res){ canvas.toBlob(res, 'image/jpeg', quality); });
+    if (!jpg) throw new Error('JPG로 저장하지 못했습니다');
+    return { blob: jpg, width: canvas.width, height: canvas.height };
+  }
+
+  async function addFiles(fileList){
+    var files = Array.prototype.slice.call(fileList || []);
+    if (!files.length) return;
+    if (!heicReady && !files.every(function(f){ return /^image\/(jpeg|png|webp)$/i.test(f.type); })){
+      showErr(errBox, 'HEIC 변환 엔진을 불러오지 못했습니다. 인터넷 연결을 확인하고 새로고침해 주세요.');
+      return;
+    }
+    st.busy = true; sync();
+    showErr(errBox, '');
+    progWrap.hidden = false;
+    var quality = (parseInt($('#heicQuality').value, 10) || 92) / 100;
+    var maxSide = parseInt($('#heicMax').value, 10) || 0;
+    var errors = [], used = {};
+    for (var i = 0; i < files.length; i++){
+      var f = files[i];
+      var pct = Math.round(i / files.length * 100);
+      bar.style.width = pct + '%'; barWrap.setAttribute('aria-valuenow', String(pct));
+      progText.textContent = (i+1) + ' / ' + files.length + '장 변환 중 · ' + f.name;
+      if (f.size > 50*1024*1024){ errors.push(f.name + ': 50MB 초과'); continue; }
+      try {
+        var r = await convertOne(f, quality, maxSide);
+        var base = sanitizeName(f.name) || 'photo';
+        var name = base + '.jpg';
+        var n = 1;
+        while (used[name]){ name = base + '(' + (++n) + ').jpg'; }
+        used[name] = 1;
+        var item = { name: name, blob: r.blob, width: r.width, height: r.height, origSize: f.size, url: URL.createObjectURL(r.blob) };
+        st.items.push(item);
+        addCard(item);
+      } catch (e){
+        errors.push(f.name + ': ' + (e && e.message ? e.message : '변환 실패'));
+      }
+      await new Promise(function(res){ setTimeout(res, 0); });
+    }
+    bar.style.width = '100%'; barWrap.setAttribute('aria-valuenow', '100');
+    progText.textContent = '변환 완료 · ' + st.items.length + '장';
+    setTimeout(function(){ progWrap.hidden = true; }, 1200);
+    if (errors.length) showErr(errBox, errors.slice(0, 3).join(' / '));
+    st.busy = false; sync();
+    if (st.items.length) toast(st.items.length + '장을 JPG로 변환했어요');
+  }
+
+  drop.addEventListener('dragover', function(e){ e.preventDefault(); drop.classList.add('drag'); });
+  drop.addEventListener('dragleave', function(){ drop.classList.remove('drag'); });
+  drop.addEventListener('drop', function(e){
+    e.preventDefault(); drop.classList.remove('drag');
+    if (e.dataTransfer && e.dataTransfer.files.length) addFiles(e.dataTransfer.files);
+  });
+  drop.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); input.click(); } });
+  input.addEventListener('change', function(){ addFiles(input.files); input.value = ''; });
+  $('#heicQuality').addEventListener('input', function(){ $('#heicQualityOut').textContent = this.value + '%'; });
+  resetBtn.addEventListener('click', resetAll);
+  zipBtn.addEventListener('click', async function(){
+    if (!st.items.length) return;
+    zipBtn.disabled = true;
+    try {
+      var files = [];
+      for (var i = 0; i < st.items.length; i++){
+        var buf = await st.items[i].blob.arrayBuffer();
+        files.push({ name: st.items[i].name, data: new Uint8Array(buf) });
+      }
+      downloadBlob(buildZip(files), 'heic_to_jpg_' + new Date().toISOString().slice(0,10) + '.zip');
+      toast('ZIP 파일로 저장했어요');
+    } catch (e){ toast('ZIP 저장에 실패했어요'); }
+    finally { zipBtn.disabled = false; }
+  });
+
+  sync();
+  window.__heicTest = { st: st, addFiles: addFiles };
+}
+
+/* ================= 3. 텍스트 정리 ================= */
+function buildEmojiMap(){
+  return [
+    ['✅','[O]'],['✔','[O]'],['☑','[O]'],['🆗','[OK]'],['⭕','[O]'],
+    ['❌','[X]'],['❎','[X]'],['✖','[X]'],['🚫','[금지]'],['⛔','[금지]'],
+    ['⚠','(주의)'],['❗','!'],['❕','!'],['‼','!!'],['⁉','?!'],['❓','?'],['❔','?'],['💡','(아이디어)'],
+    ['🔥','(불꽃)'],['✨','(반짝)'],['⭐','★'],['🌟','★'],['💫','(반짝)'],['📌','(고정)'],['📍','(위치)'],['📎','(첨부)'],
+    ['👍','(좋아요)'],['👏','(박수)'],['🙏','(감사)'],['💪','(화이팅)'],['🙌','(만세)'],['🤝','(악수)'],['👋','(인사)'],['🙇','(인사)'],
+    ['😊','(웃음)'],['😀','(웃음)'],['🙂','(웃음)'],['😄','(웃음)'],['😁','(웃음)'],['😂','(웃음)'],['😭','(눈물)'],['😢','(슬픔)'],
+    ['😡','(화남)'],['😠','(화남)'],['😍','(하트눈)'],['🤔','(고민)'],['😅','(땀)'],['😴','(졸림)'],['😮','(놀람)'],['🤯','(놀람)'],['🥳','(축하)'],
+    ['❤','♥'],['💕','♥'],['💖','♥'],['💙','♥'],['💚','♥'],['🖤','♥'],['💛','♥'],['💜','♥'],['🧡','♥'],
+    ['🎉','(축하)'],['🎊','(축하)'],['🎁','(선물)'],['🎈','(풍선)'],['🍀','(행운)'],['🌸','(꽃)'],['🌷','(꽃)'],['🌹','(꽃)'],
+    ['📅','(날짜)'],['📆','(날짜)'],['🗓','(달력)'],['⏰','(알람)'],['⏱','(시간)'],['⌚','(시계)'],['🕐','(시간)'],['⏳','(대기)'],
+    ['📞','☎'],['☎','☎'],['📱','(휴대폰)'],['✉','✉'],['📧','(메일)'],['📩','(메일)'],['📨','(메일)'],['💬','(말풍선)'],['📝','(메모)'],
+    ['📁','(폴더)'],['📂','(폴더)'],['🗂','(폴더)'],['💾','(저장)'],['🖨','(인쇄)'],['📋','(목록)'],['📄','(문서)'],['📃','(문서)'],['📊','(그래프)'],['📈','(상승)'],['📉','(하락)'],
+    ['🔍','(검색)'],['🔎','(검색)'],['🔒','(잠금)'],['🔓','(열림)'],['🔑','(열쇠)'],['🔔','(알림)'],['📢','(공지)'],
+    ['⚡','(번개)'],['💯','100점'],['🆕','NEW'],['🆓','무료'],['💸','(돈)'],['💰','(돈)'],['💳','(카드)'],['🧾','(영수증)'],
+    ['☀','(맑음)'],['🌤','(구름)'],['☁','(구름)'],['🌧','(비)'],['☔','(비)'],['❄','(눈)'],['🌂','(우산)'],['🌈','(무지개)'],
+    ['☕','(커피)'],['🍚','(밥)'],['🍽','(식사)'],['🍺','(맥주)'],['🎵','♪'],['🎶','♪'],['▶','▶'],['⏸','||'],['⏩','▶▶'],
+    ['➡','→'],['⬅','←'],['⬆','↑'],['⬇','↓'],['↔','↔'],['↕','↕'],['⤴','↗'],['⤵','↘'],
+    ['㈜','(주)'],['㈔','(사)'],['™','(TM)'],['©','(C)'],['®','(R)'],['㎏','kg'],['㎝','cm'],['㎜','mm'],['㎞','km'],['㎖','mL'],['㎡','m²'],['㎥','m³'],['℃','°C'],['℉','°F'],['㎐','Hz'],['㎧','m/s']
+  ];
+}
+
+function initText(){
+  var inputEl = $('#textInput'), outEl = $('#textOut');
+  var modeEls = $$('input[name="lbMode"]');
+  var EMOJI_MAP = buildEmojiMap();
+  var emojiRe = null, pictRe = null;
+  try { emojiRe = new RegExp('[\\u{1F000}-\\u{1FAFF}\\u{1F1E6}-\\u{1F1FF}\\u{2600}-\\u{27BF}\\u{2B00}-\\u{2BFF}\\u{FE0F}\\u{200D}\\u{20E3}\\u{1F3FB}-\\u{1F3FF}]', 'gu'); } catch(e){ emojiRe = /[\u2600-\u27BF\u2B00-\u2BFF]/g; }
+  try { pictRe = new RegExp('\\p{Extended_Pictographic}', 'gu'); } catch(e){ pictRe = null; }
+
+  function mode(){ var el = modeEls.filter(function(m){ return m.checked; })[0]; return el ? el.value : 'paragraph'; }
+
+  function normalizeSymbols(s){
+    // 보이지 않는 문자 제거
+    s = s.replace(/[\u200B-\u200D\u2060\uFEFF]/g, '');
+    // 변형 선택자·피부색·ZWJ
+    s = s.replace(/[\uFE0E\uFE0F]/g, '');
+    s = s.replace(/[\u{1F3FB}-\u{1F3FF}]/gu, '');
+    s = s.replace(/\u20E3/g, '');
+    // 전각 → 반각
+    s = s.replace(/[\uFF01-\uFF5E]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); });
+    s = s.replace(/\u3000/g, ' ');
+    // 원문자·괄호 숫자
+    s = s.replace(/[\u2460-\u2473]/g, function(c){ return (c.charCodeAt(0) - 0x2460 + 1) + ')'; });
+    s = s.replace(/[\u2474-\u2487]/g, function(c){ return '(' + (c.charCodeAt(0) - 0x2474 + 1) + ')'; });
+    s = s.replace(/[\u2488-\u249B]/g, function(c){ return (c.charCodeAt(0) - 0x2488 + 1) + '.'; });
+    // 인용부호·대시·말줄임
+    s = s.replace(/[\u201C\u201D\u201E\u201F\u2033]/g, '"');
+    s = s.replace(/[\u2018\u2019\u201A\u201B\u2032]/g, "'");
+    s = s.replace(/[\u300C\u300D]/g, '"');
+    s = s.replace(/[\u300E\u300F]/g, "'");
+    s = s.replace(/[\u2013\u2014\u2015\u2212]/g, '-');
+    s = s.replace(/\u2026/g, '...');
+    // 줄바꿈 없는 공백류 → 일반 공백
+    s = s.replace(/[\u00A0\u2007\u2009\u202F\u205F]/g, ' ');
+    // 불릿 변형
+    s = s.replace(/[\u25AA\u25AB\u25FE\u2043\u2219]/g, '•');
+    return s;
+  }
+
+  function applyEmoji(s, m){
+    if (m === 'keep') return s;
+    if (m === 'remove') s = s.replace(/[★☆♥♡♪※→←↑↓↔⇒⇔]/g, '');
+    var tokens = [];
+    var out = s;
+    EMOJI_MAP.forEach(function(pair, i){
+      if (out.indexOf(pair[0]) !== -1){
+        var tok = '\u0001' + i + '\u0001';
+        out = out.split(pair[0]).join(tok);
+      }
+    });
+    if (emojiRe) out = out.replace(emojiRe, '');
+    if (pictRe) out = out.replace(pictRe, '');
+    out = out.replace(/\u0001(\d+)\u0001/g, function(_, n){
+      var p = EMOJI_MAP[parseInt(n, 10)];
+      return (!p || m === 'remove') ? '' : p[1];
+    });
+    return out;
+  }
+
+  function isListLine(t){ return /^\s*([•·▪◦‣※*]|\(?\d{1,2}[.)]|[a-zA-Z][.)])\s+/.test(t); }
+
+  function process(raw){
+    var m = mode();
+    var s = String(raw).replace(/\r\n?/g, '\n');
+    var optList = $('#optList').checked, optHyphen = $('#optHyphen').checked;
+    var optSpaces = $('#optSpaces').checked, optTrim = $('#optTrim').checked;
+    var optBlank = $('#optBlank').checked, optPunct = $('#optPunct').checked;
+    var emojiMode = $('#emojiMode').value;
+
+    if (optHyphen) s = s.replace(/([A-Za-z])-\n([a-z])/g, '$1$2');
+    s = normalizeSymbols(s);
+    s = applyEmoji(s, emojiMode);
+
+    var beforeLines = s.split('\n').length;
+    if (m === 'oneline'){
+      s = s.split('\n').map(function(l){ return l.trim(); }).filter(Boolean).join(' ');
+    } else if (m === 'blank'){
+      s = s.split('\n').filter(function(l){ return l.trim() !== ''; }).join('\n');
+    } else {
+      var blocks = s.split(/\n[ \t]*\n/);
+      s = blocks.map(function(block){
+        var lines = block.split('\n');
+        var out = [], prevList = false;
+        lines.forEach(function(line){
+          var t = optTrim ? line.trim() : line;
+          if (!t && !optTrim) { out.push(''); prevList = false; return; }
+          var list = optList && isListLine(t);
+          if (!out.length) out.push(t);
+          else if (list || prevList) out.push(t);
+          else out[out.length-1] += ' ' + t;
+          prevList = list;
+        });
+        return out.join('\n');
+      }).join('\n\n');
+    }
+
+    if (optTrim) s = s.split('\n').map(function(l){ return l.trim(); }).join('\n');
+    if (optSpaces) s = s.replace(/[ \t]{2,}/g, ' ');
+    if (optPunct) s = s.replace(/[ \t]+([,.!?;:])/g, '$1');
+    if (optBlank) s = s.replace(/\n{3,}/g, '\n\n');
+    s = s.replace(/^\n+/, '').replace(/\n+$/, '');
+    if (optSpaces) s = s.replace(/[ \t]{2,}/g, ' ');
+    return { text: s, beforeLines: beforeLines };
+  }
+
+  function render(){
+    var raw = inputEl.value;
+    var r = process(raw);
+    if (!raw){ outEl.textContent = ''; }
+    else if (r.text === raw){ outEl.textContent = r.text; }
+    else outEl.textContent = r.text;
+    var chars = Array.from(r.text).length;
+    var noSpace = Array.from(r.text.replace(/\s/g, '')).length;
+    var lines = r.text ? r.text.split('\n').length : 0;
+    var bytes = new TextEncoder().encode(r.text).length;
+    $('#tChars').textContent = fmtInt(chars);
+    $('#tNoSpace').textContent = fmtInt(noSpace);
+    $('#tLines').textContent = fmtInt(lines);
+    $('#tBytes').textContent = fmtInt(bytes);
+    var removed = raw ? Math.max(0, Array.from(raw).length - chars) : 0;
+    var afterLines = r.text ? r.text.split('\n').length : 0;
+    var lineDiff = raw ? r.beforeLines - afterLines : 0;
+    var bits = [];
+    if (removed || lineDiff > 0){
+      if (lineDiff > 0) bits.push('줄 ' + lineDiff + '개 정리');
+      if (removed > 0) bits.push(removed + '자 제거');
+      $('#textDiff').textContent = bits.join(' · ');
+    } else {
+      $('#textDiff').textContent = raw ? '변경 없음' : '변경 없음';
+    }
+  }
+
+  inputEl.addEventListener('input', render);
+  modeEls.forEach(function(el){ el.addEventListener('change', function(){
+    $('#lbHint').textContent = el.value === 'oneline'
+      ? '한 줄로 붙이기: 모든 줄바꿈을 공백으로 바꿔 한 문단으로 만듭니다. 메일 본문·게시글에 붙일 때 좋습니다.'
+      : el.value === 'blank'
+        ? '빈 줄만 삭제: 빈 줄만 없애고 원래 줄바꿈은 그대로 둡니다. 표·목록을 살릴 때 좋습니다.'
+        : '문단 유지: 문단 안의 줄바꿈만 공백으로 펴고, 빈 줄로 나뉜 문단 사이는 그대로 둡니다. PDF 복사문에 가장 잘 맞습니다.';
+    render();
+  }); });
+  ['optList','optHyphen','optSpaces','optTrim','optBlank','optPunct','emojiMode'].forEach(function(id){
+    $('#' + id).addEventListener('change', render);
+  });
+  $('#emojiMode').addEventListener('change', function(){
+    $('#emojiHint').textContent = this.value === 'remove'
+      ? '이모지·특수문자를 모두 지웁니다. 문서·문자 메시지에 맞춘 깔끔한 문장이 필요할 때 쓰세요.'
+      : this.value === 'keep'
+        ? '이모지는 그대로 두고 전각문자·따옴표·공백류만 정리합니다. 최신 기기로만 보낼 때 쓰세요.'
+        : '✅ → [O], 🔥 → (불꽃), 화살표는 →로. 구형 기기에서 네모로 깨지는 문자를 널리 표시되는 문자로 바꿉니다.';
+  });
+
+  $('#textPaste').addEventListener('click', async function(){
+    try {
+      var txt = await navigator.clipboard.readText();
+      if (txt){ inputEl.value = txt; render(); toast('붙여넣었어요'); }
+      else toast('클립보드가 비어 있어요');
+    } catch (e){ toast('붙여넣기가 막혔어요. 칸을 길게 눌러 붙여넣어 주세요'); }
+  });
+  $('#textClear').addEventListener('click', function(){ inputEl.value = ''; render(); inputEl.focus(); });
+  $('#textSample').addEventListener('click', function(){
+    inputEl.value = '안녕하세요, ＯＯ팀 김대리입니다.\n\n어제 보내주신 견적서 잘 받았습니다.\n확인해 보니 3페이지 단가가\n2026년 기준과 다르게 적혀 있어\n수정 요청드립니다 ✅\n\n• 납기일: 12/20 → 12/23\n• 금액: 3,500,000원 → 3,650,000원\n\n🔥 급한 건이라 오늘 중 회신 부탁드려요!\n감사합니다 🙏';
+    render(); toast('예시를 넣었어요');
+  });
+  $('#textCopy').addEventListener('click', function(){
+    var txt = outEl.textContent || '';
+    if (!txt){ toast('복사할 내용이 없어요'); return; }
+    copyText(txt, '정리한 글을 복사했어요');
+  });
+
+  render();
+  window.__textTest = { process: process, render: render };
+}
+
+function copyText(text, okMsg){
+  function done(ok){
+    if (ok){
+      var cs = $('#textCopyState');
+      if (cs){ cs.classList.add('show'); setTimeout(function(){ cs.classList.remove('show'); }, 1800); }
+      toast(okMsg || '복사했어요');
+    } else {
+      toast('복사가 막혔어요. 직접 선택해 복사해 주세요');
+    }
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(fallbackCopy(text)); });
+  } else { done(fallbackCopy(text)); }
+}
+function fallbackCopy(text){
+  try {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed'; ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = document.execCommand('copy');
+    document.body.removeChild(ta);
+    return ok;
+  } catch(e){ return false; }
+}
+
+/* ================= 4. 주휴수당 · 퇴직금 ================= */
+function initPayroll(){
+  var MIN_WAGE = 10320, MONTH_WEEKS = 4.345;
+  var hwWage = $('#hwWage'), hwHours = $('#hwHours'), hwDays = $('#hwDays');
+  var payStart = $('#payStart'), payEnd = $('#payEnd'), payWages = $('#payWages'), payHours = $('#payHours'), payMonthly = $('#payMonthly');
+  var KEY = 'work-tools.payroll.v1';
+
+  function moneyInput(el){
+    el.addEventListener('input', function(){
+      var digits = el.value.replace(/[^0-9]/g, '');
+      el.value = digits ? parseInt(digits, 10).toLocaleString('ko-KR') : '';
+    });
+    el.addEventListener('blur', function(){
+      if (el.value) el.value = parseInt(el.value.replace(/[^0-9]/g,''), 10).toLocaleString('ko-KR');
+    });
+  }
+  moneyInput(hwWage); moneyInput(payWages); moneyInput(payMonthly);
+  hwHours.addEventListener('input', function(){
+    var v = hwHours.value.replace(/[^0-9.]/g, '');
+    var parts = v.split('.');
+    hwHours.value = parts.length > 2 ? parts[0] + '.' + parts.slice(1).join('') : v;
+  });
+
+  function calcHw(){
+    var wage = num(hwWage.value);
+    var hours = num(hwHours.value);
+    var capped = Math.min(hours, 40);
+    var eligible = hours >= 15;
+    var leaveHours = eligible ? Math.min(8, capped / 40 * 8) : 0;
+    var weekPay = Math.floor(wage * leaveHours);
+    var totalWeek = Math.floor(wage * hours + weekPay);
+    var monthPay = Math.floor(weekPay * MONTH_WEEKS);
+    var monthTotal = Math.floor(totalWeek * MONTH_WEEKS);
+    var effective = hours > 0 ? Math.round((wage * hours + weekPay) / hours) : 0;
+
+    $('#hwWeek').textContent = won(weekPay);
+    $('#hwWeekSub').textContent = eligible
+      ? (hours >= 40 ? '시급 × 8시간 (주 40시간 이상)' : '시급 × (' + hours + '÷40×8) = ' + (Math.round(leaveHours*100)/100) + '시간분')
+      : '주 15시간 미만은 주휴수당이 발생하지 않습니다';
+    $('#hwMonth').textContent = won(monthPay);
+    $('#hwTotal').textContent = won(totalWeek);
+    $('#hwEffective').textContent = won(effective);
+    $('#hwMonthTotal').textContent = won(monthTotal);
+    $('#hwLineHours').textContent = hours + '시간';
+    $('#hwLineLeave').textContent = (Math.round(leaveHours*100)/100) + '시간';
+    $('#hwLinePay').textContent = won(weekPay);
+    $('#hwLineTotal').textContent = won(totalWeek);
+    $('#hwKpi').classList.toggle('gray', !eligible || !wage);
+
+    var ok = $('#hwOk'), warn = $('#hwWarn');
+    var msgs = [];
+    if (!wage) msgs.push('시급을 입력해 주세요.');
+    if (wage && wage < MIN_WAGE) msgs.push('2026년 최저임금(' + won(MIN_WAGE) + ')보다 낮습니다. 최저임금 미달 여부를 확인하세요.');
+    if (hours > 0 && hours < 15) msgs.push('1주 소정근로시간이 15시간 미만이면 주휴수당이 발생하지 않습니다.');
+    if (hours > 40) msgs.push('40시간을 넘는 시간(연장근로)은 주휴수당 계산에서 빠져 40시간으로 계산했습니다.');
+    if (msgs.length){ warn.hidden = false; warn.innerHTML = msgs.join('<br>'); } else { warn.hidden = true; warn.textContent = ''; }
+    if (eligible && hours <= 40 && wage >= MIN_WAGE && wage > 0){
+      ok.hidden = false; ok.textContent = '주휴수당 대상입니다(주 15시간 이상). 이번 주 소정근로일을 모두 출근해야 받을 수 있어요.';
+    } else { ok.hidden = true; ok.textContent = ''; }
+  }
+
+  function isoLocal(d){
+    var p = function(n){ return String(n).padStart(2, '0'); };
+    return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+  }
+  function isoToday(){ return isoLocal(new Date()); }
+  function shiftYears(iso, y){
+    var d = new Date(iso + 'T00:00:00');
+    d.setFullYear(d.getFullYear() + y);
+    return isoLocal(d);
+  }
+
+  function calcPay(){
+    var s = payStart.value, e = payEnd.value;
+    var wages = num(payWages.value);
+    var hours = parseFloat(payHours.value) || 0;
+    var warn = $('#payWarn'), ok = $('#payOk');
+    var msgs = [];
+    var days = 0, years = 0, periodDays = 0, daily = 0, amount = 0;
+
+    if (s && e){
+      var ds = new Date(s + 'T00:00:00'), de = new Date(e + 'T00:00:00');
+      days = Math.round((de - ds) / 86400000) + 1;
+      var threeAgo = new Date(de.getTime());
+      threeAgo.setMonth(threeAgo.getMonth() - 3);
+      periodDays = Math.round((de - threeAgo) / 86400000);
+      years = days / 365;
+      if (days > 0 && periodDays > 0 && wages > 0){
+        daily = wages / periodDays;
+        amount = daily * 30 * (days / 365);
+      }
+      if (days <= 0) msgs.push('퇴사일이 입사일보다 빠릅니다. 날짜를 확인해 주세요.');
+      if (days > 0 && days < 365) msgs.push('계속근로기간이 1년 미만이면 법정 퇴직금이 발생하지 않습니다.');
+    } else {
+      msgs.push('입사일과 퇴사일을 입력해 주세요.');
+    }
+    if (hours < 15) msgs.push('4주 평균 1주 소정근로시간이 15시간 미만이면 퇴직급여가 적용되지 않습니다.');
+    if (!wages) msgs.push('최근 3개월 임금 총액을 입력해 주세요.');
+    if (days < 365 || hours < 15) amount = 0;
+
+    $('#payAmount').textContent = won(amount);
+    $('#payDays').innerHTML = fmtInt(Math.max(days,0)) + '<small>일</small>';
+    $('#payYears').innerHTML = (years > 0 ? (Math.floor(years*100)/100) : 0) + '<small>년</small>';
+    $('#payDaily').textContent = won(daily);
+    $('#payPeriodDays').innerHTML = fmtInt(periodDays) + '<small>일</small>';
+    $('#paySub').textContent = amount > 0 ? '1일 평균임금 ' + won(daily) + ' × 30일 × ' + fmtInt(days) + '÷365' : '1일 평균임금 × 30일 × 재직일수÷365';
+    $('#payLineWages').textContent = won(wages);
+    $('#payLinePeriod').textContent = fmtInt(periodDays) + '일';
+    $('#payLineDaily').textContent = won(daily);
+    $('#payLine30').textContent = won(daily * 30);
+    $('#payLineTotal').textContent = won(amount);
+    $('#payKpi').classList.toggle('gray', amount <= 0);
+
+    if (msgs.length){ warn.hidden = false; warn.innerHTML = msgs.join('<br>'); } else { warn.hidden = true; warn.textContent = ''; }
+    if (!msgs.length && amount > 0){
+      ok.hidden = false;
+      ok.textContent = '퇴직금 요건(1년 이상·주 15시간 이상)을 채웠습니다. 퇴직일부터 14일 이내 지급이 원칙입니다.';
+    } else { ok.hidden = true; ok.textContent = ''; }
+  }
+
+  function save(){
+    try {
+      localStorage.setItem(KEY, JSON.stringify({
+        wage: hwWage.value, hours: hwHours.value, days: hwDays.value, payHours: payHours.value
+      }));
+    } catch(e){}
+  }
+  function load(){
+    try {
+      var raw = localStorage.getItem(KEY);
+      if (!raw) return;
+      var d = JSON.parse(raw);
+      if (d.wage) hwWage.value = d.wage;
+      if (d.hours) hwHours.value = d.hours;
+      if (d.days) hwDays.value = d.days;
+      if (d.payHours) payHours.value = d.payHours;
+    } catch(e){}
+  }
+
+  [hwWage, hwHours, hwDays, payHours].forEach(function(el){ el.addEventListener('input', save); el.addEventListener('change', save); });
+  [hwWage, hwHours, hwDays].forEach(function(el){ el.addEventListener('input', calcHw); el.addEventListener('change', calcHw); });
+  [payStart, payEnd, payWages, payHours].forEach(function(el){ el.addEventListener('input', calcPay); el.addEventListener('change', calcPay); });
+  $('#payFillMonthly').addEventListener('click', function(){
+    var m = num(payMonthly.value);
+    if (!m){ toast('월급을 먼저 입력해 주세요'); payMonthly.focus(); return; }
+    payWages.value = (m * 3).toLocaleString('ko-KR');
+    calcPay();
+    toast('월급 × 3으로 채웠어요');
+  });
+
+  // 초기값: 오늘 기준 예시 (퇴사일 오늘, 입사일 2년 전)
+  var today = isoToday();
+  payEnd.value = today;
+  payStart.value = shiftYears(today, -2);
+  load();
+  calcHw();
+  calcPay();
+  window.__payTest = { calcHw: calcHw, calcPay: calcPay };
+}
+
+/* ================= 시작 ================= */
+document.addEventListener('DOMContentLoaded', function(){
+  initTabs();
+  initPdf();
+  initHeic();
+  initText();
+  initPayroll();
+  bootEngines();
+});
+})();
+
+</script>
+</body>
+</html>
